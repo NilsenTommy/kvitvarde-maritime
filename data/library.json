@@ -1,0 +1,4041 @@
+{
+ "totals": {
+  "version": "1.33.0",
+  "models": 1297,
+  "categories": 42,
+  "signs": 416,
+  "programs": 42,
+  "layouts": 77,
+  "packages": 163,
+  "controls": 5928
+ },
+ "products": {
+  "console-main": {
+   "id": "console-main",
+   "range": "bridge",
+   "name": "Main console",
+   "code": "KV-0413",
+   "summary": "Centre console with three 24-inch displays set flush in the front.",
+   "intro": "Centre console with three 24-inch displays set flush in the front.",
+   "this": "",
+   "size": [
+    1762,
+    1200,
+    938
+   ],
+   "controls": 4,
+   "screens": 0,
+   "triangles_far": 454,
+   "far_from": 7,
+   "technical": [],
+   "technical_note": [],
+   "when": [
+    "The heart of the navigation console on medium and large ships.",
+    "Consider instead: With two chairs and levers between them, use Main console with centre tongue. Small wheelhouse: Console with two 24\" displays."
+   ],
+   "where": [
+    "On the centreline, facing forward. Keep at least 800 mm, preferably 1,000 mm, to the front bulkhead."
+   ],
+   "variants": [],
+   "connections": [],
+   "control_groups": [
+    [
+     "doors and hatches",
+     "4",
+     "Cabinet door 1\u20134"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.34 MB",
+     "Blender; collection Main console"
+    ],
+    [
+     "scene.glb",
+     "0.15 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.33 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.03 MB",
+     "From 7 m away: 454 triangles, one material"
+    ]
+   ]
+  },
+  "display-24": {
+   "id": "display-24",
+   "range": "bridge",
+   "name": "Display 24\"",
+   "code": "KV-0506",
+   "summary": "Display set flush in a console front, with glass front, dimming and source selection.",
+   "intro": "Display set flush in a console front, with glass front, dimming and source selection.",
+   "this": "",
+   "size": [
+    548,
+    374,
+    69
+   ],
+   "controls": 5,
+   "screens": 1,
+   "triangles_far": 97,
+   "far_from": 2,
+   "technical": [],
+   "technical_note": [],
+   "when": [
+    "Radar, ECDIS, chart plotter or conning overview."
+   ],
+   "where": [
+    "Fits the pockets in Main console, Main console with centre tongue, Console with one 24\" display and Console with two 24\" displays."
+   ],
+   "variants": [],
+   "connections": [],
+   "control_groups": [
+    [
+     "push buttons",
+     "4",
+     "Brighter, Darker, Select picture source, Day/night"
+    ],
+    [
+     "toggle buttons",
+     "1",
+     "Display on/off"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.40 MB",
+     "Blender; collection Display 24\""
+    ],
+    [
+     "scene.glb",
+     "0.04 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.32 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.01 MB",
+     "From 2 m away: 97 triangles, one material"
+    ]
+   ]
+  },
+  "touch-panel-15": {
+   "id": "touch-panel-15",
+   "range": "bridge",
+   "name": "Touch panel 15\"",
+   "code": "KV-0510",
+   "summary": "For alarm systems and power management on smaller ships.",
+   "intro": "Touch display for pages of buttons: wipers, horn, lights, winches and cameras.",
+   "this": "For alarm systems and power management on smaller ships.",
+   "size": [
+    358,
+    258,
+    59
+   ],
+   "controls": 3,
+   "screens": 1,
+   "triangles_far": 161,
+   "far_from": 2,
+   "technical": [],
+   "technical_note": [],
+   "when": [
+    "Replaces a crowd of separate switches. Keep physical controls for steering, propulsion and emergency stops."
+   ],
+   "where": [
+    "Flush in a desk, cabinet door or bulkhead frame."
+   ],
+   "variants": [
+    [
+     "Touch panel 15\" (this one)",
+     "For alarm systems and power management on smaller ships."
+    ],
+    [
+     "Touch panel 10\"",
+     "The standard size for bridge desks."
+    ],
+    [
+     "Touch panel 7\"",
+     "For cabinet doors, cabins and narrow desks."
+    ],
+    [
+     "Touch panel 12\"",
+     "For winches, cranes and control rooms."
+    ]
+   ],
+   "connections": [],
+   "control_groups": [
+    [
+     "push buttons",
+     "3",
+     "Back, Home, Brightness"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.27 MB",
+     "Blender; collection Touch panel 15\""
+    ],
+    [
+     "scene.glb",
+     "0.05 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.16 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.01 MB",
+     "From 2 m away: 161 triangles, one material"
+    ]
+   ]
+  },
+  "emergency-management-table-55": {
+   "id": "emergency-management-table-55",
+   "range": "bridge",
+   "name": "Emergency management table, 55\"",
+   "code": "KV-0517",
+   "summary": "A drawing of the ship on a large touch display, with doors, dampers, detectors and teams. Everyone on the bridge sees what is done and what is left.",
+   "intro": "A drawing of the ship on a large touch display, with doors, dampers, detectors and teams. Everyone on the bridge sees what is done and what is left.",
+   "this": "",
+   "size": [
+    1500,
+    1296,
+    809
+   ],
+   "controls": 5,
+   "screens": 1,
+   "triangles_far": 433,
+   "far_from": 7,
+   "technical": [],
+   "technical_note": [],
+   "when": [
+    "Passenger ships and other ships with many people on board. Shows the fire picture, and can show cameras and stability.",
+    "Consider instead: A paper plan and Fire panel for the console on cargo ships."
+   ],
+   "where": [
+    "In the safety centre or aft on the bridge, with free space all round."
+   ],
+   "variants": [],
+   "connections": [],
+   "control_groups": [
+    [
+     "toggle buttons",
+     "5",
+     "Fire, Water ingress, Abandon ship, Man overboard, Drill"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.60 MB",
+     "Blender; collection Emergency management table, 55\""
+    ],
+    [
+     "scene.glb",
+     "0.14 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.30 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.02 MB",
+     "From 7 m away: 433 triangles, one material"
+    ]
+   ]
+  },
+  "operator-seat-arm-consoles": {
+   "id": "operator-seat-arm-consoles",
+   "range": "bridge",
+   "name": "Operator seat with arm consoles",
+   "code": "KV-0439",
+   "summary": "A tall chair with a wide console in each armrest for levers, joystick and panels. Everything turns with the chair, and the arms swing out so that the operator can get up.",
+   "intro": "A tall chair with a wide console in each armrest for levers, joystick and panels. Everything turns with the chair, and the arms swing out so that the operator can get up.",
+   "this": "",
+   "size": [
+    1140,
+    1506,
+    986
+   ],
+   "controls": 5,
+   "screens": 0,
+   "triangles_far": 520,
+   "far_from": 20,
+   "technical": [],
+   "technical_note": [],
+   "when": [
+    "Where the operator needs the levers under the hands and nothing in front: cockpits, display walls, dynamic positioning, winch and crane stations.",
+    "Consider instead: Helm chair when the levers are on a desk, Winch operator chair for a complete chair with winch controls."
+   ],
+   "where": [
+    "On the floor facing the work. Leave 900 mm on each side for the arms to swing out, and 700 mm behind."
+   ],
+   "variants": [],
+   "connections": [],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "4",
+     "Swing out the armrest, left, Swing out the armrest, right, Turn the chair, Recline the back"
+    ],
+    [
+     "sliders and sliding parts",
+     "1",
+     "Slide the chair"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.63 MB",
+     "Blender; collection Operator seat with arm consoles"
+    ],
+    [
+     "scene.glb",
+     "0.33 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.69 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.04 MB",
+     "From 20 m away: 520 triangles, one material, 4 loose parts"
+    ]
+   ]
+  },
+  "radar-control-panel": {
+   "id": "radar-control-panel",
+   "range": "bridge",
+   "name": "Radar control panel",
+   "code": "KV-0121",
+   "summary": "Full set of 48 controls. For ship bridges.",
+   "intro": "Keys and knobs for the radar: gain and clutter, range, bearing line and range ring, targets and trackball.",
+   "this": "Full set of 48 controls. For ship bridges.",
+   "size": [
+    430,
+    158,
+    94
+   ],
+   "controls": 48,
+   "screens": 0,
+   "triangles_far": 462,
+   "far_from": 2,
+   "technical": [],
+   "technical_note": [],
+   "when": [
+    "One per radar display. The picture itself is shown on a Display 24\" or Display 27\"."
+   ],
+   "where": [
+    "On the desk below the radar display, within 675 mm of the front edge."
+   ],
+   "variants": [
+    [
+     "Radar control panel (this one)",
+     "Full set of 48 controls. For ship bridges."
+    ],
+    [
+     "Radar control panel, compact",
+     "Half the width, with the main keys and one knob. For boats and side consoles."
+    ]
+   ],
+   "connections": [],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "6",
+     "Bearing line (EBL), Range ring (VRM), Gain, Sea clutter, Rain clutter, Scroll wheel"
+    ],
+    [
+     "push buttons",
+     "35",
+     "Bearing lines off, Move the bearing line origin, Range rings off, Parallel index lines, Pulse length, Range down, Range up, North up / heading up, True / relative motion, Move centre, Hide the heading line, Fixed range rings, Echo trails, Vector time, Chart under the radar picture, Sea/ground stabilisation, Echo averaging, User-defined 1\u20134, Menu, Follow targets, Target data, Drop target, Target list, AIS target in the picture, Limits for CPA/TCPA, Man overboard, Brightness, Acknowledge alarm, Left mouse button, Right mouse button, Cancel, Confirm"
+    ],
+    [
+     "toggle buttons",
+     "6",
+     "Bearing line 1, Bearing line 2, Range ring 1, Range ring 2, Transmit on/off, Automatic tuning"
+    ],
+    [
+     "trackball",
+     "1",
+     "Trackball"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "1.28 MB",
+     "Blender; collection Radar control panel"
+    ],
+    [
+     "scene.glb",
+     "0.43 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "1.18 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.03 MB",
+     "From 2 m away: 462 triangles, one material"
+    ]
+   ]
+  },
+  "magnetic-compass-binnacle": {
+   "id": "magnetic-compass-binnacle",
+   "range": "bridge",
+   "name": "Magnetic compass in binnacle",
+   "code": "KV-0113",
+   "summary": "Compass that works without power, with correcting spheres on the sides and magnets in the cabinet.",
+   "intro": "Compass that works without power, with correcting spheres on the sides and magnets in the cabinet.",
+   "this": "",
+   "size": [
+    636,
+    1086,
+    417
+   ],
+   "controls": 2,
+   "screens": 0,
+   "triangles_far": 399,
+   "far_from": 15,
+   "technical": [],
+   "technical_note": [],
+   "when": [
+    "The heading reference when everything electric fails. Required as standard or spare compass on most ships."
+   ],
+   "where": [
+    "On the centreline, normally on the deck above the wheelhouse, well away from steel masses, speakers and motors."
+   ],
+   "variants": [],
+   "connections": [],
+   "control_groups": [
+    [
+     "covers",
+     "1",
+     "Open the hood"
+    ],
+    [
+     "doors and hatches",
+     "1",
+     "Hatch to the magnets"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.58 MB",
+     "Blender; collection Magnetic compass in binnacle"
+    ],
+    [
+     "scene.glb",
+     "0.26 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.52 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.03 MB",
+     "From 15 m away: 399 triangles, one material"
+    ]
+   ]
+  },
+  "engine-telegraph-pedestal": {
+   "id": "engine-telegraph-pedestal",
+   "range": "bridge",
+   "name": "Engine telegraph on a pedestal",
+   "code": "KV-0442",
+   "summary": "The classic telegraph: a round dial and a lever that clicks from full ahead to full astern.",
+   "intro": "The classic telegraph: a round dial and a lever that clicks from full ahead to full astern.",
+   "this": "",
+   "size": [
+    340,
+    1267,
+    340
+   ],
+   "controls": 1,
+   "screens": 0,
+   "triangles_far": 383,
+   "far_from": 7,
+   "technical": [],
+   "technical_note": [],
+   "when": [
+    "Classic and museum ships, or as decoration on a yacht. The angle is \u2212108\u00b0 at full ahead, 0\u00b0 at stop and 108\u00b0 at full astern, 27\u00b0 for each step.",
+    "Consider instead: Engine telegraph (emergency orders) for the panel on a modern ship."
+   ],
+   "where": [
+    "Beside the wheel, turned so that the officer reads the dial."
+   ],
+   "variants": [],
+   "connections": [],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "1",
+     "Order to the engine room"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.40 MB",
+     "Blender; collection Engine telegraph on a pedestal"
+    ],
+    [
+     "scene.glb",
+     "0.16 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.29 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.02 MB",
+     "From 7 m away: 383 triangles, one material"
+    ]
+   ]
+  },
+  "engine-medium-speed-8-3200kw": {
+   "id": "engine-medium-speed-8-3200kw",
+   "range": "machinery",
+   "name": "Medium-speed engine, 8 cylinders, 3,200 kW",
+   "code": "KV-2004",
+   "summary": "For larger coastal ships, supply vessels and car ferries. Two on gearbox-twin-input-6400kw drive one propeller.",
+   "intro": "The normal main engine of a working ship. Heavy, long-lived, and serviced in place: the crankcase doors and the grey injection cover open, and each cylinder can be lifted out alone.",
+   "this": "For larger coastal ships, supply vessels and car ferries. Two on Twin-input gear, 2 \u00d7 3,200 kW drive one propeller.",
+   "size": [
+    5255,
+    3342,
+    1414
+   ],
+   "controls": 20,
+   "screens": 1,
+   "triangles_far": 2304,
+   "far_from": 20,
+   "technical": [
+    [
+     "Power",
+     "3,200 kW"
+    ],
+    [
+     "Speed",
+     "900 rpm"
+    ],
+    [
+     "Cylinders",
+     "8"
+    ],
+    [
+     "Arrangement",
+     "in-line"
+    ],
+    [
+     "Working principle",
+     "4-stroke"
+    ],
+    [
+     "Bore",
+     "270 mm"
+    ],
+    [
+     "Stroke",
+     "380 mm"
+    ],
+    [
+     "Dry weight",
+     "36,600 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Cargo ships, ferries, trawlers and offshore vessels that run at high load for days. Drives a controllable pitch propeller through a gear, at constant or variable speed.",
+    "Consider instead: Low-speed engine, 5 cylinders, 4,300 kW for long ocean voyages at steady speed; diesel-electric if the load varies much."
+   ],
+   "where": [
+    "On the centreline over a stiff double bottom, flywheel aft. Keep 1,000 mm clear on both sides, and at least 1,300 mm of free height above the cylinder covers with a lifting beam, so a piston can be drawn. Twin engines stand with 2,500 mm between the centrelines."
+   ],
+   "variants": [
+    [
+     "Medium-speed engine, 8 cylinders, 3,200 kW (this one)",
+     "For larger coastal ships, supply vessels and car ferries. Two on Twin-input gear, 2 \u00d7 3,200 kW drive one propeller."
+    ],
+    [
+     "Medium-speed engine, 6 cylinders, 2,400 kW",
+     "For coastal cargo ships of 80-110 m, fishing vessels and small ferries."
+    ],
+    [
+     "Medium-speed engine, 9 cylinders, 5,400 kW",
+     "Larger cylinders. For anchor handlers, ro-ro ships and trawlers with high bollard pull."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_shaft_out",
+     "Flywheel, output to coupling or gear",
+     "shaft",
+     "2,230, 1,350, 0",
+     "1161 mm"
+    ],
+    [
+     "KOB_exhaust_out",
+     "Exhaust outlet, turbocharger",
+     "exhaust",
+     "-1,914, 3,318, -216",
+     "318 mm"
+    ],
+    [
+     "KOB_seawater_in",
+     "Low temperature or sea water pump, inlet",
+     "cooling-water",
+     "-2,482, 1,606, 230",
+     "122 mm"
+    ],
+    [
+     "KOB_freshwater_in",
+     "High temperature water pump, inlet",
+     "cooling-water",
+     "-2,482, 1,606, -230",
+     "122 mm"
+    ],
+    [
+     "KOB_fuel_in",
+     "Fuel inlet",
+     "fuel",
+     "1,904, 1,831, 540",
+     "40 mm"
+    ],
+    [
+     "KOB_start_air_in",
+     "Starting air inlet, 30 bar",
+     "starting-air",
+     "1,904, 1,085, 567",
+     "43 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "1",
+     "Turn the crankshaft"
+    ],
+    [
+     "selector switches",
+     "4",
+     "Emergency stop lever: fuel off, Lubricating oil filter: change over, Turning gear: in and out, Local or remote control"
+    ],
+    [
+     "toggle buttons",
+     "2",
+     "Start the engine, Stop the engine"
+    ],
+    [
+     "latching stop buttons",
+     "1",
+     "Emergency stop engine"
+    ],
+    [
+     "doors and hatches",
+     "12",
+     "Crankcase door 1\u20138, Cover over the fuel injection 1\u20134"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "2.11 MB",
+     "Blender; collection Medium-speed engine, 8 cylinders, 3,200 kW"
+    ],
+    [
+     "scene.glb",
+     "2.17 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "3.32 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.15 MB",
+     "From 20 m away: 2,304 triangles, one material"
+    ]
+   ]
+  },
+  "engine-low-speed-6-10700kw": {
+   "id": "engine-low-speed-6-10700kw",
+   "range": "machinery",
+   "name": "Low-speed engine, 6 cylinders, 10,700 kW",
+   "code": "KV-2007",
+   "summary": "Over 8 m high. For bulk carriers, tankers and container feeders.",
+   "intro": "Turns so slowly that it drives the propeller directly, without a gear. Uses the least fuel of all. The ship goes astern by stopping the engine and starting it the other way.",
+   "this": "Over 8 m high. For bulk carriers, tankers and container feeders.",
+   "size": [
+    8036,
+    8392,
+    5802
+   ],
+   "controls": 12,
+   "screens": 1,
+   "triangles_far": 2387,
+   "far_from": 80,
+   "technical": [
+    [
+     "Power",
+     "10,700 kW"
+    ],
+    [
+     "Speed",
+     "117 rpm"
+    ],
+    [
+     "Cylinders",
+     "6"
+    ],
+    [
+     "Arrangement",
+     "in-line"
+    ],
+    [
+     "Working principle",
+     "2-stroke"
+    ],
+    [
+     "Bore",
+     "500 mm"
+    ],
+    [
+     "Stroke",
+     "2,214 mm"
+    ],
+    [
+     "Dry weight",
+     "226,000 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Ocean-going cargo ships at steady speed: bulk carriers, tankers and container ships.",
+    "Consider instead: Medium-speed engine, 9 cylinders, 5,400 kW with gear where the height is limited, as on ferries and ro-ro ships."
+   ],
+   "where": [
+    "Far aft on the centreline, on its own foundation in the double bottom. It is several decks high: the engine room is built around it, with the ship's galleries meeting the two galleries on the engine. Leave 2,000 mm of crane height above the exhaust valves."
+   ],
+   "variants": [
+    [
+     "Low-speed engine, 6 cylinders, 10,700 kW (this one)",
+     "Over 8 m high. For bulk carriers, tankers and container feeders."
+    ],
+    [
+     "Low-speed engine, 5 cylinders, 4,300 kW",
+     "About 6 m high. For small tankers and general cargo ships."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_exhaust_out",
+     "Exhaust outlet, turbocharger",
+     "exhaust",
+     "1,458, 8,310, -2,600",
+     "837 mm"
+    ],
+    [
+     "KOB_shaft_out",
+     "Thrust shaft flange, direct to the propeller shaft",
+     "shaft",
+     "4,081, 1,190, 0",
+     "978 mm"
+    ],
+    [
+     "KOB_fuel_in",
+     "Fuel inlet",
+     "fuel",
+     "2,931, 5,875, 1,100",
+     "130 mm"
+    ],
+    [
+     "KOB_cooling_water_in",
+     "Cooling water inlet",
+     "cooling-water",
+     "2,931, 1,700, 1,600",
+     "160 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "1",
+     "Turn the crankshaft"
+    ],
+    [
+     "selector switches",
+     "2",
+     "Turning gear: in and out, Local or remote control"
+    ],
+    [
+     "toggle buttons",
+     "2",
+     "Start the engine, Stop the engine"
+    ],
+    [
+     "latching stop buttons",
+     "1",
+     "Emergency stop engine"
+    ],
+    [
+     "doors and hatches",
+     "6",
+     "Crankcase door 1\u20136"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "2.04 MB",
+     "Blender; collection Low-speed engine, 6 cylinders, 10,700 kW"
+    ],
+    [
+     "scene.glb",
+     "2.10 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "3.43 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.16 MB",
+     "From 80 m away: 2,387 triangles, one material"
+    ]
+   ]
+  },
+  "generating-set-500kw": {
+   "id": "generating-set-500kw",
+   "range": "machinery",
+   "name": "Generating set 500 kW",
+   "code": "KV-2009",
+   "summary": "Main source of power on coastal ships with cranes or refrigerated cargo, and on small diesel-electric ships.",
+   "intro": "A high-speed diesel and a generator on one frame, with its own control box. Makes 400 V for the ship's network.",
+   "this": "Main source of power on coastal ships with cranes or refrigerated cargo, and on small diesel-electric ships.",
+   "size": [
+    2341,
+    1450,
+    741
+   ],
+   "controls": 9,
+   "screens": 1,
+   "triangles_far": 1707,
+   "far_from": 20,
+   "technical": [
+    [
+     "Electrical power",
+     "500 kW"
+    ],
+    [
+     "Apparent power",
+     "625 kVA"
+    ],
+    [
+     "Speed",
+     "1,500 rpm"
+    ],
+    [
+     "Voltage",
+     "400 V"
+    ],
+    [
+     "Frequency",
+     "50 Hz"
+    ],
+    [
+     "Cylinders",
+     "6"
+    ],
+    [
+     "Arrangement",
+     "in-line"
+    ],
+    [
+     "Working principle",
+     "4-stroke"
+    ],
+    [
+     "Bore",
+     "145 mm"
+    ],
+    [
+     "Dry weight",
+     "4,300 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Auxiliary power on every ship with a mechanical main engine: normally two sets that can each carry the ship alone. Three or four equal sets make a diesel-electric ship.",
+    "Consider instead: Shaft generator 350 kW makes cheaper power at sea; batteries take the peaks."
+   ],
+   "where": [
+    "Engine room, lengthwise in the ship, 700 mm clear around each set. Exhaust and sea water connections are at the engine end."
+   ],
+   "variants": [
+    [
+     "Generating set 500 kW (this one)",
+     "Main source of power on coastal ships with cranes or refrigerated cargo, and on small diesel-electric ships."
+    ],
+    [
+     "Generating set 30 kW, sound enclosure",
+     "Quiet box with opening doors, for boats and as a harbour set on small ships."
+    ],
+    [
+     "Generating set 150 kW",
+     "Auxiliary set for coastal ships, tugs and fishing vessels."
+    ],
+    [
+     "Generating set 1,000 kW, V12",
+     "Compact, 690 V, 60 Hz. For diesel-electric propulsion in offshore vessels and yachts."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_shaft_out",
+     "Flywheel in SAE housing, output to gear or coupling",
+     "shaft",
+     "185, 620, 0",
+     "470 mm"
+    ],
+    [
+     "KOB_exhaust_out",
+     "Exhaust outlet, turbocharger",
+     "exhaust",
+     "25, 1,441, -254",
+     "133 mm"
+    ],
+    [
+     "KOB_seawater_in",
+     "Sea water pump, inlet",
+     "cooling-water",
+     "-1,074, 606, 206",
+     "38 mm"
+    ],
+    [
+     "KOB_power_out",
+     "Generator terminals",
+     "power",
+     "633, 899, -157",
+     "60 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "1",
+     "Turn the crankshaft"
+    ],
+    [
+     "selector switches",
+     "1",
+     "Local or remote control"
+    ],
+    [
+     "toggle buttons",
+     "2",
+     "Start the engine, Stop the engine"
+    ],
+    [
+     "latching stop buttons",
+     "2",
+     "Emergency stop engine (\u00d72)"
+    ],
+    [
+     "parts that lift off",
+     "2",
+     "Oil filler cap, Expansion tank cap"
+    ],
+    [
+     "drawers and pull-out units",
+     "1",
+     "Oil dipstick"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "1.70 MB",
+     "Blender; collection Generating set 500 kW"
+    ],
+    [
+     "scene.glb",
+     "1.45 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "2.27 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.12 MB",
+     "From 20 m away: 1,707 triangles, one material"
+    ]
+   ]
+  },
+  "gearbox-reduction-5500kw": {
+   "id": "gearbox-reduction-5500kw",
+   "range": "machinery",
+   "name": "Reduction gear, 5,500 kW, with power take-off",
+   "code": "KV-2017",
+   "summary": "One engine in, one propeller out, and a shaft on the aft side that can drive a generator.",
+   "intro": "Lowers 750-900 rpm to a slow, efficient propeller speed. Holds the clutch and the thrust bearing. It does not reverse: that is done with the propeller pitch.",
+   "this": "One engine in, one propeller out, and a shaft on the aft side that can drive a generator.",
+   "size": [
+    2225,
+    2044,
+    2100
+   ],
+   "controls": 8,
+   "screens": 0,
+   "triangles_far": 938,
+   "far_from": 20,
+   "technical": [
+    [
+     "Largest engine power",
+     "5,500 kW"
+    ],
+    [
+     "Reduction ratio",
+     "3.9"
+    ],
+    [
+     "Dry weight",
+     "14,500 kg"
+    ],
+    [
+     "Reversing",
+     "no"
+    ],
+    [
+     "Power take-off",
+     "1,500 kW"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "One gear per propeller on ships with medium-speed engines or large electric motors."
+   ],
+   "where": [
+    "Aft of the engine with Flexible coupling between. The input is 1,350 mm and the output 620 mm above the foundation, the same as the medium-speed engines and Thrust bearing, shaft brake and shaft lock. 700 mm clear at the control panel side."
+   ],
+   "variants": [
+    [
+     "Reduction gear, 5,500 kW, with power take-off (this one)",
+     "One engine in, one propeller out, and a shaft on the aft side that can drive a generator."
+    ],
+    [
+     "Twin-input gear, 2 \u00d7 3,200 kW",
+     "Two engines on one propeller, 2,500 mm apart. Each has its own clutch, so the ship can sail slowly on one engine."
+    ],
+    [
+     "Hybrid reduction gear, 8,500 kW, two inputs",
+     "Ocean-going tugs: Medium-speed engine, V12, 7,200 kW and Propulsion motor for gear, 2,500 kW, with cooler, run at 1,300 kW, on one propeller. The motor stands aft of the gear with its shaft forward, 1,280 mm to port of the propeller shaft, on KOB_motor_in."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_shaft_in",
+     "Input from the engine coupling",
+     "shaft",
+     "-1,022, 1,350, 0",
+     "608 mm"
+    ],
+    [
+     "KOB_pto_out",
+     "Power take-off for a shaft generator",
+     "shaft",
+     "870, 1,460, -650",
+     "260 mm"
+    ],
+    [
+     "KOB_shaft_out",
+     "Output flange to the propeller shaft, with built-in thrust bearing",
+     "shaft",
+     "1,120, 620, 0",
+     "436 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "3",
+     "Turn the input shaft, Turn the propeller shaft, Turn the generator output shaft"
+    ],
+    [
+     "selector switches",
+     "2",
+     "Lubricating oil filter: change over, Local or remote control"
+    ],
+    [
+     "toggle buttons",
+     "2",
+     "Engage, Disengage"
+    ],
+    [
+     "latching stop buttons",
+     "1",
+     "Emergency disconnect"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "1.01 MB",
+     "Blender; collection Reduction gear, 5,500 kW, with power take-off"
+    ],
+    [
+     "scene.glb",
+     "0.86 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "1.14 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.06 MB",
+     "From 20 m away: 938 triangles, one material"
+    ]
+   ]
+  },
+  "azimuth-thruster-1000kw": {
+   "id": "azimuth-thruster-1000kw",
+   "range": "propulsion",
+   "name": "Azimuth thruster 1,000 kW with nozzle",
+   "code": "KV-2022",
+   "summary": "A propeller in a nozzle that turns all the way round under the hull. It both drives and steers the ship, so there is no rudder.",
+   "intro": "A propeller in a nozzle that turns all the way round under the hull. It both drives and steers the ship, so there is no rudder.",
+   "this": "",
+   "size": [
+    2040,
+    5006,
+    2290
+   ],
+   "controls": 2,
+   "screens": 0,
+   "triangles_far": 718,
+   "far_from": 60,
+   "technical": [
+    [
+     "Power",
+     "1,000 kW"
+    ],
+    [
+     "Speed",
+     "1,200 rpm"
+    ],
+    [
+     "Thrust",
+     "170 kN"
+    ],
+    [
+     "Propeller diameter",
+     "1,800 mm"
+    ],
+    [
+     "Nozzle",
+     "yes"
+    ],
+    [
+     "Steering",
+     "360 degrees"
+    ],
+    [
+     "Dry weight",
+     "9,800 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Tugs, offshore vessels with dynamic positioning, double-ended ferries and barges. Two or more per ship.",
+    "Consider instead: Tunnel thruster 450 kW for sideways force only, Pod drive 1,500 kW, 2.3 m propeller for a faster ship with electric power, Cycloidal propeller 900 kW, 1.8 m where the direction must change at once."
+   ],
+   "where": [
+    "Bolted in a round well in the bottom of the hull. The origin is in the middle of the flange: the electric motor stands 2.1 m above it, the nozzle reaches 2.9 m below."
+   ],
+   "variants": [],
+   "connections": [
+    [
+     "KOB_power_in",
+     "Cables to the drive motor",
+     "power",
+     "640, 1,300, 0",
+     "90 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "2",
+     "Turn the thruster, Turn the propeller"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.75 MB",
+     "Blender; collection Azimuth thruster 1,000 kW with nozzle"
+    ],
+    [
+     "scene.glb",
+     "0.56 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.86 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.05 MB",
+     "From 60 m away: 718 triangles, one material"
+    ]
+   ]
+  },
+  "propeller-controllable-pitch-4-2m": {
+   "id": "propeller-controllable-pitch-4-2m",
+   "range": "propulsion",
+   "name": "Controllable pitch propeller, 4.2 m",
+   "code": "KV-2133",
+   "summary": "5,400 kW at 150 rpm, four blades with moderate skew, for 17 to 18 knots. Starboard side.",
+   "intro": "Blades that turn in the hub while the propeller runs, on propellers made as a right- and left-handed pair. Each side goes ahead or astern without stopping the engine.",
+   "this": "5,400 kW at 150 rpm, four blades with moderate skew, for 17 to 18 knots. Starboard side.",
+   "size": [
+    1699,
+    3954,
+    3954
+   ],
+   "controls": 6,
+   "screens": 0,
+   "triangles_far": 573,
+   "far_from": 35,
+   "technical": [
+    [
+     "Diameter",
+     "4,200 mm"
+    ],
+    [
+     "Blades",
+     "4"
+    ],
+    [
+     "Pitch",
+     "controllable, feathering"
+    ],
+    [
+     "Pitch ratio",
+     "1.05"
+    ],
+    [
+     "Blade area ratio",
+     "0.58"
+    ],
+    [
+     "Skew",
+     "26 degrees"
+    ],
+    [
+     "Largest power",
+     "5,400 kW"
+    ],
+    [
+     "Speed",
+     "150 rpm"
+    ],
+    [
+     "Rotation",
+     "right-handed seen from astern"
+    ],
+    [
+     "Material",
+     "nickel aluminium bronze"
+    ],
+    [
+     "Dry weight",
+     "14,200 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Tugs, ferries and offshore ships with two shafts and more than 3,600 kW on each.",
+    "Consider instead: Controllable pitch propeller, 2.9 m up to 3,600 kW."
+   ],
+   "where": [
+    "Outside the hull at the end of each shaft. The origin is on the shaft axis at the forward face of the hub, and aft is +X. Right-handed to starboard and left-handed to port, so the tops turn outwards."
+   ],
+   "variants": [
+    [
+     "Controllable pitch propeller, 4.2 m (this one)",
+     "5,400 kW at 150 rpm, four blades with moderate skew, for 17 to 18 knots. Starboard side."
+    ],
+    [
+     "Controllable pitch propeller, 4.2 m, left-handed",
+     "The port propeller of the pair."
+    ],
+    [
+     "Controllable pitch propeller for nozzle, 4.4 m",
+     "8,500 kW at 140 rpm, with wide blade tips that run close inside Propeller nozzle for 4.4 m propeller. Starboard side."
+    ],
+    [
+     "Controllable pitch propeller for nozzle, 4.4 m, left-handed",
+     "The port propeller of the pair."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_shaft_in",
+     "Forward face of the hub, on the shaft axis",
+     "shaft",
+     "0, 0, 0",
+     "1134 mm"
+    ],
+    [
+     "KOB_propeller_plane",
+     "Centre of the blades: a nozzle is centred here",
+     "mounting",
+     "608, 0, 0",
+     "4200 mm"
+    ],
+    [
+     "KOB_hub_aft",
+     "Aft face of the hub, behind the cap",
+     "mounting",
+     "1,162, 0, 0",
+     "1021 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "5",
+     "Blade 1\u20134: pitch, Turn the propeller"
+    ],
+    [
+     "parts that lift off",
+     "1",
+     "Take off the hub cap"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.39 MB",
+     "Blender; collection Controllable pitch propeller, 4.2 m"
+    ],
+    [
+     "scene.glb",
+     "0.33 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.51 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.03 MB",
+     "From 35 m away: 573 triangles, one material, 1 loose part"
+    ]
+   ]
+  },
+  "rudder-flap-6-4m2": {
+   "id": "rudder-flap-6-4m2",
+   "range": "propulsion",
+   "name": "Flap rudder, 6.4 m\u00b2",
+   "code": "KV-2118",
+   "summary": "The aft quarter is a flap on hinges that turns further than the rudder itself. The water is thrown out almost sideways, so the ship turns in little more than its own length.",
+   "intro": "The aft quarter is a flap on hinges that turns further than the rudder itself. The water is thrown out almost sideways, so the ship turns in little more than its own length.",
+   "this": "",
+   "size": [
+    2320,
+    5747,
+    804
+   ],
+   "controls": 2,
+   "screens": 0,
+   "triangles_far": 537,
+   "far_from": 25,
+   "technical": [
+    [
+     "Area",
+     "6.4 m\u00b2"
+    ],
+    [
+     "Largest angle",
+     "45 degrees each way"
+    ],
+    [
+     "Suits propeller",
+     "2.2-2.9 m"
+    ],
+    [
+     "Flap angle for each degree of rudder",
+     "0.85 degrees"
+    ],
+    [
+     "Torque",
+     "150 kNm"
+    ],
+    [
+     "Works best at",
+     "0-18 knots"
+    ],
+    [
+     "Dry weight",
+     "7,600 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Ferries, supply vessels, fishing vessels and coastal ships that come to the quay every day, and river ships.",
+    "Consider instead: Fishtail rudder, 4.6 m\u00b2 has no hinges to wear, but more resistance ahead."
+   ],
+   "where": [
+    "As Spade rudder, 8.6 m\u00b2. The flap follows by itself: folger in data.json says 0.85 degrees for each degree of rudder."
+   ],
+   "variants": [],
+   "connections": [
+    [
+     "KOB_hull",
+     "Where the hull plating meets the rudder",
+     "mounting",
+     "0, 2,088, 0",
+     "600 mm"
+    ],
+    [
+     "KOB_stock_top",
+     "Top of the rudder stock, to the steering gear",
+     "shaft",
+     "0, 3,810, 0",
+     "310 mm"
+    ],
+    [
+     "KOB_propeller_line",
+     "Leading edge at shaft height, behind the propeller",
+     "mounting",
+     "-680, 0, 0",
+     "350 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "2",
+     "Turn the rudder, Turn the flap"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.53 MB",
+     "Blender; collection Flap rudder, 6.4 m\u00b2"
+    ],
+    [
+     "scene.glb",
+     "0.41 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.57 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.03 MB",
+     "From 25 m away: 537 triangles, one material"
+    ]
+   ]
+  },
+  "waterjet-1800kw": {
+   "id": "waterjet-1800kw",
+   "range": "propulsion",
+   "name": "Waterjet 1,800 kW",
+   "code": "KV-3101",
+   "summary": "Two or four in ships of 25-45 m. Needs a gear.",
+   "intro": "A pump inside the hull draws water in through the bottom and throws it out aft. The nozzle turns the jet to steer, and a bucket drops into the jet and sends it forward to stop or go astern. Nothing hangs below the keel.",
+   "this": "Two or four in ships of 25-45 m. Needs a gear.",
+   "size": [
+    4378,
+    1479,
+    1296
+   ],
+   "controls": 3,
+   "screens": 0,
+   "triangles_far": 1157,
+   "far_from": 25,
+   "technical": [
+    [
+     "Largest power",
+     "1,800 kW"
+    ],
+    [
+     "Speed",
+     "1,150 rpm"
+    ],
+    [
+     "Thrust",
+     "105 kN"
+    ],
+    [
+     "Impeller diameter",
+     "720 mm"
+    ],
+    [
+     "Impeller blades",
+     "6"
+    ],
+    [
+     "Steering",
+     "25 degrees to each side"
+    ],
+    [
+     "Reversing",
+     "bucket"
+    ],
+    [
+     "Shaft height above bottom",
+     "684 mm"
+    ],
+    [
+     "Dry weight",
+     "2,100 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Fast craft from about 25 knots: patrol and rescue boats, crew boats, fast ferries. Also in shallow water, and where people swim near the stern. Not for slow or heavily loaded ships: below about 20 knots a propeller uses much less fuel.",
+    "Consider instead: High-speed propeller, 3 blades, 0.72 m below about 30 knots, Sterndrive 220 kW for a small boat."
+   ],
+   "where": [
+    "Through the transom, with the shaft level. The origin is on the shaft axis at the outside of the transom, and aft is +X: everything at negative x is inside the boat. The intake lies flush with the bottom of the hull, so the shaft stands 0.95 \u00d7 the impeller diameter above the bottom. Leave the space behind the transom free for the nozzle and the bucket."
+   ],
+   "variants": [
+    [
+     "Waterjet 1,800 kW (this one)",
+     "Two or four in ships of 25-45 m. Needs a gear."
+    ],
+    [
+     "Waterjet 400 kW",
+     "One or two in boats of 10-16 m. Turns as fast as a boat diesel, so it needs no gear."
+    ],
+    [
+     "Waterjet 1,800 kW, booster",
+     "Has no nozzle that turns and no bucket. Put it between two Waterjet 1,800 kW for more speed at less weight and cost; it is stopped in harbour."
+    ],
+    [
+     "Waterjet 600 kW for a V bottom, port",
+     "Pilot boats and fast boats of 16-22 m with two engines of 600 kW. The intake is cut for 19 degrees of deadrise on the port side. Works with Waterjet panel with display, 7\" and Waterjet control, two jets."
+    ],
+    [
+     "Waterjet 600 kW for a V bottom, starboard",
+     "The starboard jet of the pair. About 1.6 m of it is inside the boat."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_power_in",
+     "Cable to the hydraulic pump",
+     "power",
+     "-972, 749, 0",
+     "30 mm"
+    ],
+    [
+     "KOB_shaft_in",
+     "Shaft flange, from the gear or engine",
+     "shaft",
+     "-2,088, 0, 0",
+     "368 mm"
+    ],
+    [
+     "KOB_transom",
+     "Outside of the transom: the flange is bolted here",
+     "mounting",
+     "0, 0, 0",
+     "1296 mm"
+    ],
+    [
+     "KOB_hull_bottom",
+     "Water intake, flush with the bottom of the hull",
+     "mounting",
+     "-1,602, -684, 0",
+     "1548 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "3",
+     "Turn the impeller, Steer with the nozzle, Lower the bucket to go astern"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.97 MB",
+     "Blender; collection Waterjet 1,800 kW"
+    ],
+    [
+     "scene.glb",
+     "0.87 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "1.36 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.07 MB",
+     "From 25 m away: 1,157 triangles, one material, 1 loose part"
+    ]
+   ]
+  },
+  "mooring-winch-hydraulic-500kn": {
+   "id": "mooring-winch-hydraulic-500kn",
+   "range": "mooring",
+   "name": "Mooring winch, hydraulic, 500 kN",
+   "code": "KV-2201",
+   "summary": "Barges, large tankers and rigs with wire. Oil drive can stand still under full load without getting hot.",
+   "intro": "Hauls in the mooring rope, keeps it on a drum, and holds it with a band brake while the ship lies alongside. A claw clutch lets each drum turn free of the shaft.",
+   "this": "Barges, large tankers and rigs with wire. Oil drive can stand still under full load without getting hot.",
+   "size": [
+    4818,
+    2260,
+    2153
+   ],
+   "controls": 4,
+   "screens": 0,
+   "triangles_far": 1177,
+   "far_from": 65,
+   "technical": [
+    [
+     "Pull",
+     "500 kN"
+    ],
+    [
+     "Brake holds",
+     "1,500 kN"
+    ],
+    [
+     "Rope or wire",
+     "52 mm"
+    ],
+    [
+     "Rope on the drum",
+     "450 m"
+    ],
+    [
+     "Speed of the line",
+     "0-12 m/min"
+    ],
+    [
+     "Motor",
+     "130 kW"
+    ],
+    [
+     "Pressure",
+     "250 bar"
+    ],
+    [
+     "Dry weight",
+     "27,500 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Every ship that moors with ropes too heavy for hands: from about 60 metres. Two to four winches forward and as many aft are normal on a cargo ship.",
+    "Consider instead: Mooring winch with automatic tension, 150 kN where tide or cargo moves the ship much; Capstan, 50 kN where one rope now and then is enough."
+   ],
+   "where": [
+    "On the mooring deck with the drum square to the fairlead, and at least 15 drum widths from it to the first fixed roller if there is room, so the rope lays itself evenly. The rope goes out towards \u2212Z; the operator stands at +Z, behind the rope. Leave 900 mm free on that side."
+   ],
+   "variants": [
+    [
+     "Mooring winch, hydraulic, 500 kN (this one)",
+     "Barges, large tankers and rigs with wire. Oil drive can stand still under full load without getting hot."
+    ],
+    [
+     "Mooring winch, split drum, 100 kN",
+     "Coastal ships of 60 to 120 metres. The wide part of the drum stores the rope; the narrow part takes the pull with a single layer, so the brake always holds the same load."
+    ],
+    [
+     "Mooring winch, two split drums, 250 kN",
+     "Ships of 120 to 230 metres. Two ropes on one motor: one can be hauled while the brake holds the other."
+    ],
+    [
+     "Mooring winch, two drums",
+     "Two drums with rope."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_warping_head",
+     "Where a rope is laid round the warping head",
+     "rope",
+     "-1,695, 1,600, 0",
+     "540 mm"
+    ],
+    [
+     "KOB_rope_out",
+     "Rope from the drum towards the fairlead",
+     "rope",
+     "-129, 1,960, 0",
+     "52 mm"
+    ],
+    [
+     "KOB_oil",
+     "Two hydraulic hoses from the power unit",
+     "pipe",
+     "2,811, 678, -52",
+     "56 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "3",
+     "Brake, drum, Turn the drum, Run the winch"
+    ],
+    [
+     "selector switches",
+     "1",
+     "Clutch, drum"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "1.22 MB",
+     "Blender; collection Mooring winch, hydraulic, 500 kN"
+    ],
+    [
+     "scene.glb",
+     "1.22 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "2.12 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.07 MB",
+     "From 65 m away: 1,177 triangles, one material"
+    ]
+   ]
+  },
+  "anchor-windlass-hydraulic-102mm": {
+   "id": "anchor-windlass-hydraulic-102mm",
+   "range": "mooring",
+   "name": "Anchor windlass, hydraulic, 102 mm",
+   "code": "KV-2203",
+   "summary": "The largest ships, floating rigs and storage ships. Chain only, with a hand brake and a second brake in the motor that closes by itself when the oil pressure is lost.",
+   "intro": "Heaves the anchor with a chain wheel whose pockets fit the links. The chain comes over the wheel from the hawse pipe and falls straight down to the chain locker. When the anchor is out, a chain stopper takes the load, not the windlass.",
+   "this": "The largest ships, floating rigs and storage ships. Chain only, with a hand brake and a second brake in the motor that closes by itself when the oil pressure is lost.",
+   "size": [
+    3825,
+    2277,
+    2636
+   ],
+   "controls": 5,
+   "screens": 0,
+   "triangles_far": 850,
+   "far_from": 65,
+   "technical": [
+    [
+     "Pull",
+     "690 kN"
+    ],
+    [
+     "Brake holds",
+     "4,700 kN"
+    ],
+    [
+     "Chain",
+     "102 mm"
+    ],
+    [
+     "Speed of the line",
+     "9 m/min"
+    ],
+    [
+     "Motor",
+     "160 kW"
+    ],
+    [
+     "Pressure",
+     "280 bar"
+    ],
+    [
+     "Dry weight",
+     "39,000 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Every ship has anchors, and a windlass for them. The wheel fits one size of chain only: choose the windlass by the chain, and the chain by the anchor."
+   ],
+   "where": [
+    "On the forecastle, with KOB_chain_out in line with chain stopper and hawse pipe, and KOB_chain_locker over the chain locker. The chain goes out towards \u2212Z and the operator stands at +Z."
+   ],
+   "variants": [
+    [
+     "Anchor windlass, hydraulic, 102 mm (this one)",
+     "The largest ships, floating rigs and storage ships. Chain only, with a hand brake and a second brake in the motor that closes by itself when the oil pressure is lost."
+    ],
+    [
+     "Anchor windlass, two chain wheels, 26 mm",
+     "Workboats, small ferries and coasters up to about 60 metres. One motor in the middle, one clutch and brake for each anchor."
+    ],
+    [
+     "Combined windlass and mooring winch, 64 mm, port",
+     "Cargo ships of 120 to 180 metres. Chain wheel, split rope drum and warping head on one shaft. For the port side, with the motor towards the centreline."
+    ],
+    [
+     "Combined windlass and mooring winch, 64 mm, starboard",
+     "For the starboard side, with the motor towards the centreline."
+    ],
+    [
+     "Anchor and mooring winch",
+     "Heaves the anchor with the chain wheel and a rope with the drum."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_chain_out",
+     "Chain towards the chain stopper and the hawse pipe",
+     "chain",
+     "-464, 1,329, -1,235",
+     "102 mm"
+    ],
+    [
+     "KOB_chain_locker",
+     "Chain down through the deck to the chain locker",
+     "chain",
+     "-464, 0, 660",
+     "102 mm"
+    ],
+    [
+     "KOB_oil",
+     "Two hydraulic hoses from the power unit",
+     "pipe",
+     "2,328, 620, -58",
+     "65 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "3",
+     "Brake, anchor, Turn the chain wheel, Run the winch"
+    ],
+    [
+     "selector switches",
+     "1",
+     "Clutch, anchor"
+    ],
+    [
+     "parts that lift off",
+     "1",
+     "Take away the chain"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.80 MB",
+     "Blender; collection Anchor windlass, hydraulic, 102 mm"
+    ],
+    [
+     "scene.glb",
+     "0.80 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "1.03 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.05 MB",
+     "From 65 m away: 850 triangles, one material"
+    ]
+   ]
+  },
+  "anchor-stockless-high-holding-4900kg": {
+   "id": "anchor-stockless-high-holding-4900kg",
+   "range": "mooring",
+   "name": "High holding power anchor, 4,900 kg",
+   "code": "KV-2221",
+   "summary": "Ships of about 150 to 180 metres, with 64 mm chain. Holds twice as much for its weight, so it may be a quarter lighter than a plain one.",
+   "intro": "The flukes swing 40\u00b0 to either side of the shank and dig in whichever way the anchor lands. Without a stock, it can be pulled right up into the hawse pipe.",
+   "this": "Ships of about 150 to 180 metres, with 64 mm chain. Holds twice as much for its weight, so it may be a quarter lighter than a plain one.",
+   "size": [
+    2310,
+    2384,
+    360
+   ],
+   "controls": 1,
+   "screens": 0,
+   "triangles_far": 539,
+   "far_from": 15,
+   "technical": [
+    [
+     "Dry weight",
+     "4,900 kg"
+    ],
+    [
+     "Chain",
+     "64 mm"
+    ],
+    [
+     "Largest angle",
+     "40 degrees each way"
+    ],
+    [
+     "Holds",
+     "8-10 times its own weight"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "All ships. Two at the bow, and a third as spare on ocean-going ones."
+   ],
+   "where": [
+    "The origin is at the shackle and the anchor hangs down (\u2212Y). Put it on KOB_chain_out of Hawse pipe with cover, 64 mm with the shank along the pipe, and turn fluker until the flukes lie against the hull."
+   ],
+   "variants": [
+    [
+     "High holding power anchor, 4,900 kg (this one)",
+     "Ships of about 150 to 180 metres, with 64 mm chain. Holds twice as much for its weight, so it may be a quarter lighter than a plain one."
+    ],
+    [
+     "Stockless anchor, 3,060 kg",
+     "Ships of about 90 to 120 metres, with chain of 46 to 54 mm."
+    ],
+    [
+     "High holding power anchor, 12,300 kg",
+     "Bulk carriers and tankers of about 80,000 to 100,000 tonnes, with 102 mm chain."
+    ],
+    [
+     "Stockless anchor, 480 kg",
+     "Tugs, workboats and small cargo ships of about 25 to 45 metres, with 26 mm chain from Anchor windlass, two chain wheels, 26 mm."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_chain",
+     "The end of the anchor chain, in the shackle",
+     "chain",
+     "0, 166, 0",
+     "64 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "1",
+     "Swing the flukes"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.30 MB",
+     "Blender; collection High holding power anchor, 4,900 kg"
+    ],
+    [
+     "scene.glb",
+     "0.11 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.18 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.03 MB",
+     "From 15 m away: 539 triangles, one material, 1 loose part"
+    ]
+   ]
+  },
+  "anchor-handling-winch-4000kn": {
+   "id": "anchor-handling-winch-4000kn",
+   "range": "mooring",
+   "name": "Anchor-handling and towing winch, 4,000 kN",
+   "code": "KV-3201",
+   "summary": "The main winch: one drum for anchor handling below, two towing drums above. Ships of 75 metres and more.",
+   "intro": "Winches for moving the anchors of rigs, and for long tows. They pay out under full load and are held by band brakes and water-cooled brakes.",
+   "this": "The main winch: one drum for anchor handling below, two towing drums above. Ships of 75 metres and more.",
+   "size": [
+    11848,
+    5110,
+    7927
+   ],
+   "controls": 7,
+   "screens": 0,
+   "triangles_far": 2991,
+   "far_from": 80,
+   "technical": [
+    [
+     "Pull",
+     "4,000 kN"
+    ],
+    [
+     "Brake holds",
+     "5,500 kN"
+    ],
+    [
+     "Wire diameter",
+     "84 mm"
+    ],
+    [
+     "Wire",
+     "2,500 m"
+    ],
+    [
+     "Fibre rope diameter",
+     "180 mm"
+    ],
+    [
+     "Chain",
+     "114 mm"
+    ],
+    [
+     "Speed of the line",
+     "0-25 m/min"
+    ],
+    [
+     "Motor",
+     "2,400 kW"
+    ],
+    [
+     "Drums",
+     "3"
+    ],
+    [
+     "Dry weight",
+     "285,000 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Anchor-handling tugs, supply ships, ocean-going tugs and construction ships.",
+    "Consider instead: Towing winch with rope guide, 800 kN for small tugs, Towing hook with quick release, 65 t for the simplest tow."
+   ],
+   "where": [
+    "In the middle of the ship behind the accommodation, in line with shark jaw, towing pins and stern roller. The wire goes out towards \u2212Z; turn \u2212Z towards the stern."
+   ],
+   "variants": [
+    [
+     "Anchor-handling and towing winch, 4,000 kN (this one)",
+     "The main winch: one drum for anchor handling below, two towing drums above. Ships of 75 metres and more."
+    ],
+    [
+     "Storage winch, two drums, 1,200 kN",
+     "Keeps spare wire below deck or behind the main winch."
+    ],
+    [
+     "Storage winch for fibre rope, 600 kN",
+     "Wide drum for thick, light rope to moorings in deep water."
+    ],
+    [
+     "Escort winch for tugs, 2,000 kN brake",
+     "Forward on a harbour or escort tug. Gives out and takes in while the tug brakes the big ship."
+    ],
+    [
+     "Tugger winch, 150 kN",
+     "Small winch for pulling things along the deck. Two or four at the sides."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_trommel1_rope",
+     "Rope from the top of 1: 1 lower drum, 2 upper port, 3 upper starboard",
+     "rope",
+     "170, 2,812, -900",
+     "84 mm"
+    ],
+    [
+     "KOB_chain_starboard",
+     "Chain over the chain wheel",
+     "chain",
+     "4,620, 2,488, -900",
+     "114 mm"
+    ],
+    [
+     "KOB_chain_port",
+     "Chain over the chain wheel",
+     "chain",
+     "-4,620, 2,488, -900",
+     "114 mm"
+    ],
+    [
+     "KOB_trommel2_rope",
+     "Rope from the top of 2: 1 lower drum, 2 upper port, 3 upper starboard",
+     "rope",
+     "-1,830, 4,786, 1,250",
+     "77 mm"
+    ],
+    [
+     "KOB_trommel3_rope",
+     "Rope from the top of 3: 1 lower drum, 2 upper port, 3 upper starboard",
+     "rope",
+     "1,830, 4,720, 1,250",
+     "180 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "3",
+     "Anchor drum, Towing drum, port, Towing drum, starboard"
+    ],
+    [
+     "toggle buttons",
+     "2",
+     "Start, Stop"
+    ],
+    [
+     "latching stop buttons",
+     "1",
+     "Emergency stop"
+    ],
+    [
+     "sliders and sliding parts",
+     "1",
+     "Wire guide, anchor drum"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "3.24 MB",
+     "Blender; collection Anchor-handling and towing winch, 4,000 kN"
+    ],
+    [
+     "scene.glb",
+     "3.38 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "7.94 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.19 MB",
+     "From 80 m away: 2,991 triangles, one material, 1 loose part"
+    ]
+   ]
+  },
+  "excavator-50t-electric": {
+   "id": "excavator-50t-electric",
+   "range": "cargo",
+   "name": "Excavator, 50 tonnes, electric",
+   "code": "KV-2601",
+   "summary": "Reaches 17 m. The all-round choice for coastal bulk ships of 75-100 m.",
+   "intro": "Unloads sand, gravel and crushed stone with a grab, and can load too. Runs on power from the ship through a cable, so it makes no exhaust and little noise.",
+   "this": "Reaches 17 m. The all-round choice for coastal bulk ships of 75-100 m.",
+   "size": [
+    18705,
+    7868,
+    4810
+   ],
+   "controls": 14,
+   "screens": 0,
+   "triangles_far": 1993,
+   "far_from": 80,
+   "technical": [
+    [
+     "Reach",
+     "16 m"
+    ],
+    [
+     "Motor",
+     "250 kW"
+    ],
+    [
+     "Dry weight",
+     "50,000 kg"
+    ],
+    [
+     "Grab",
+     "3.1 m\u00b3"
+    ],
+    [
+     "Unloads sand at about",
+     "400 tonnes per hour"
+    ],
+    [
+     "Voltage",
+     "690 V"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Ships with batteries, shaft generator or shore power, and ports with rules on noise and emissions. The normal choice on a gantry.",
+    "Consider instead: Excavator, 50 tonnes, diesel when the ship has no spare electric power, Cargo excavator, 15 m on Excavator gantry when the machine must pass over stacked pontoon covers, Cargo deck crane, 12 tonnes when cargo is lifted more often than dug."
+   ],
+   "where": [
+    "On Excavator gantry, 11.3 m between the rails (35 and 50 tonnes, on tracks) or bolted to the trolley of Excavator gantry with trolley, 14.4 m between the rails (80 tonnes, on a pedestal). The front, with the boom, is +X."
+   ],
+   "variants": [
+    [
+     "Excavator, 50 tonnes, electric (this one)",
+     "Reaches 17 m. The all-round choice for coastal bulk ships of 75-100 m."
+    ],
+    [
+     "Excavator, 35 tonnes, electric",
+     "Reaches 13 m. Coastal ships of 60-75 m with hatches up to 9 m wide."
+    ],
+    [
+     "Excavator, 50 tonnes, electric, short arm",
+     "Reaches 13 m with the largest grab. Fastest when the quay is close and the cargo is heavy stone."
+    ],
+    [
+     "Excavator, 50 tonnes, electric, long arm",
+     "Reaches 21 m with a small grab. Deep holds, high quays and hoppers far in from the edge."
+    ],
+    [
+     "Excavator, 80-tonne class, electric, on pedestal",
+     "Reaches 24 m, and the cab lifts 2.4 m so the operator sees down into the hold. Ships of 100-130 m."
+    ],
+    [
+     "Excavator, 80-tonne class, electric, on pedestal, long arm",
+     "Reaches 27 m. The widest ships, and unloading over another ship or barge."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_tool",
+     "Tool pin at the end of the stick",
+     "tool",
+     "14,165, 2,621, 300",
+     "90 mm"
+    ],
+    [
+     "KOB_power_in",
+     "Power from the gantry, up through the middle",
+     "power",
+     "0, 20, 0",
+     "220 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "6",
+     "Slew the machine, Oil cooler fan, Lift the boom, Extend the stick, Turn the grab, Open the grab"
+    ],
+    [
+     "toggle buttons",
+     "3",
+     "Work light, Start, Stop"
+    ],
+    [
+     "latching stop buttons",
+     "1",
+     "Emergency stop"
+    ],
+    [
+     "doors and hatches",
+     "4",
+     "Door to the oil cooler, Door to the electric motor, Door to the valves, Cab door"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "2.25 MB",
+     "Blender; collection Excavator, 50 tonnes, electric"
+    ],
+    [
+     "scene.glb",
+     "2.43 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "4.78 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.14 MB",
+     "From 80 m away: 1,993 triangles, one material, 4 loose parts"
+    ]
+   ]
+  },
+  "deck-crane-30t-26m": {
+   "id": "deck-crane-30t-26m",
+   "range": "cargo",
+   "name": "Deck crane 30 t, 26 m",
+   "code": "KV-2412",
+   "summary": "Wires from the top of the tall house hold the jib. The usual choice for bulk and grab work.",
+   "intro": "Turns all the way round, lifts with four falls of wire, and has a cab with chair, two joysticks and a display for load and radius. Cylinders and wires follow the jib when it moves.",
+   "this": "Wires from the top of the tall house hold the jib. The usual choice for bulk and grab work.",
+   "size": [
+    26818,
+    14821,
+    3460
+   ],
+   "controls": 21,
+   "screens": 1,
+   "triangles_far": 1310,
+   "far_from": 95,
+   "technical": [
+    [
+     "Safe working load",
+     "30 t"
+    ],
+    [
+     "Largest reach",
+     "26 m"
+    ],
+    [
+     "Smallest reach",
+     "7.2 m"
+    ],
+    [
+     "Load with grab",
+     "24 t"
+    ],
+    [
+     "Hoisting speed",
+     "40 m per minute"
+    ],
+    [
+     "Slewing",
+     "1.0 turns per minute"
+    ],
+    [
+     "Power",
+     "250 kW"
+    ],
+    [
+     "Hook travel",
+     "35.6 m"
+    ],
+    [
+     "Jib angle",
+     "2 \u2013 78 degrees"
+    ],
+    [
+     "Dry weight",
+     "42,000 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Geared bulk carriers and general cargo ships, one between each pair of hatches. Handysize ships often have four of 30 t."
+   ],
+   "where": [
+    "On Crane pedestal, 5 m or on a pedestal of the ship's own, with a ring diameter of 2.6 m. Place it on the centre line between two hatches, or at the side on ships with wide hatches. The jib must reach about 6 m beyond the ship's side."
+   ],
+   "variants": [
+    [
+     "Deck crane 30 t, 26 m (this one)",
+     "Wires from the top of the tall house hold the jib. The usual choice for bulk and grab work."
+    ],
+    [
+     "Low deck crane 45 t, 28 m",
+     "Two cylinders under the jib and a low house, so it hides less of the view from the bridge. For containers and heavy general cargo."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_hook",
+     "Hook: hang a grab, a spreader or slings here, in the position of the file",
+     "mounting",
+     "24,111, 4,617, 0",
+     "160 mm"
+    ],
+    [
+     "KOB_pedestal",
+     "Slewing ring, on top of the pedestal",
+     "mounting",
+     "0, 0, 0",
+     "2600 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "joysticks",
+     "2",
+     "Slew and luff, Heave and lower"
+    ],
+    [
+     "rotary knobs",
+     "3",
+     "Turn the hook, Slew the crane, Luff the jib"
+    ],
+    [
+     "push buttons",
+     "10",
+     "Slew and luff - button, Horn, Heave and lower - button, Open the grab, Close the grab, Main page, Camera, Scroll up, Scroll down, Confirm"
+    ],
+    [
+     "toggle buttons",
+     "3",
+     "Work light, Slow speed, Controls on"
+    ],
+    [
+     "latching stop buttons",
+     "1",
+     "Emergency stop"
+    ],
+    [
+     "sliders and sliding parts",
+     "1",
+     "Hoist and lower the hook"
+    ],
+    [
+     "doors and hatches",
+     "1",
+     "Cab door"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "1.45 MB",
+     "Blender; collection Deck crane 30 t, 26 m"
+    ],
+    [
+     "scene.glb",
+     "1.05 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "1.92 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.09 MB",
+     "From 95 m away: 1,310 triangles, one material, 9 loose parts"
+    ]
+   ]
+  },
+  "hatch-cover-folding-20x18-4m": {
+   "id": "hatch-cover-folding-20x18-4m",
+   "range": "cargo",
+   "name": "Folding hatch cover, 20.0 \u00d7 18.4 m",
+   "code": "KV-2401",
+   "summary": "Four panels, one pair at each end, for handysize and supramax bulk carriers. Each pair opens by itself. Goes on hatch-coaming-20x18-4m.",
+   "intro": "Pairs of steel panels joined by hinges. Two hydraulic cylinders push the pair up to an angle of 80 degrees, and the wheels at the free end roll along the coaming towards the hinge.",
+   "this": "Four panels, one pair at each end, for handysize and supramax bulk carriers. Each pair opens by itself. Goes on Hatch coaming, 20.0 \u00d7 18.4 m.",
+   "size": [
+    21640,
+    2262,
+    19950
+   ],
+   "controls": 3,
+   "screens": 0,
+   "triangles_far": 1671,
+   "far_from": 90,
+   "technical": [
+    [
+     "Clear opening, length and width",
+     "20.0 \u00d7 18.4 m"
+    ],
+    [
+     "Coaming height",
+     "1.5 m"
+    ],
+    [
+     "Panels",
+     "4"
+    ],
+    [
+     "Open angle",
+     "80 degrees"
+    ],
+    [
+     "Height above the coaming when open",
+     "5.1 m"
+    ],
+    [
+     "Opening time",
+     "150 s"
+    ],
+    [
+     "Design load",
+     "1.75 t/m\u00b2"
+    ],
+    [
+     "Dry weight",
+     "88,000 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "General cargo ships and bulk carriers up to about 60,000 t deadweight. The most common cover on ships with their own cranes, because it folds up at the ends and leaves the sides free.",
+    "Consider instead: Side-rolling hatch cover, 15.6 \u00d7 19.2 m for wide ships without cranes; Pontoon hatch cover, 6.3 m with Hatch cover gantry for one long hold on a coaster."
+   ],
+   "where": [
+    "Put the origin on the origin of the coaming of the same size: the middle of the hatch, at the top of the compression bar. The hinge posts and cylinders stand on deck outside the coaming. Keep 1.5 m of deck free beyond each end that has a hinge, and the height above the hatch free of cranes and lights."
+   ],
+   "variants": [
+    [
+     "Folding hatch cover, 20.0 \u00d7 18.4 m (this one)",
+     "Four panels, one pair at each end, for handysize and supramax bulk carriers. Each pair opens by itself. Goes on Hatch coaming, 20.0 \u00d7 18.4 m."
+    ],
+    [
+     "Folding hatch cover, 12.6 \u00d7 10.2 m",
+     "Two panels, one pair, for coasters of 60-110 m. Goes on Hatch coaming, 12.6 \u00d7 10.2 m."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_coaming",
+     "Middle of the hatch, on the compression bar of the coaming",
+     "mounting",
+     "0, 0, 0",
+     "100 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "2",
+     "Open and close the hatch, aft, Open and close the hatch, forward"
+    ],
+    [
+     "selector switches",
+     "1",
+     "Release the cleats"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.62 MB",
+     "Blender; collection Folding hatch cover, 20.0 \u00d7 18.4 m"
+    ],
+    [
+     "scene.glb",
+     "1.22 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "1.25 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.11 MB",
+     "From 90 m away: 1,671 triangles, one material, 4 loose parts"
+    ]
+   ]
+  },
+  "rotor-sail-24x4": {
+   "id": "rotor-sail-24x4",
+   "range": "wind",
+   "name": "Rotor sail 24 \u00d7 4 m, fixed",
+   "code": "KV-2301",
+   "summary": "For ships of 100 to 180 metres. 26.8 m over the deck, up to 175 kN and 220 rpm.",
+   "intro": "A tall white cylinder that spins in the wind. The wind runs faster past one side than the other, and the difference in pressure pushes the ship ahead. The propeller can do less, and the ship uses less fuel or battery.",
+   "this": "For ships of 100 to 180 metres. 26.8 m over the deck, up to 175 kN and 220 rpm.",
+   "size": [
+    7200,
+    26785,
+    7200
+   ],
+   "controls": 3,
+   "screens": 0,
+   "triangles_far": 1613,
+   "far_from": 90,
+   "technical": [
+    [
+     "Height of the cylinder",
+     "24.0 m"
+    ],
+    [
+     "Diameter",
+     "4.0 m"
+    ],
+    [
+     "Diameter of the end plate",
+     "7.2 m"
+    ],
+    [
+     "Highest speed",
+     "220 rpm"
+    ],
+    [
+     "Largest force",
+     "175 kN"
+    ],
+    [
+     "Motor",
+     "75 kW"
+    ],
+    [
+     "Motor uses on average",
+     "20 kW"
+    ],
+    [
+     "Height over the deck",
+     "26.79 m"
+    ],
+    [
+     "Runs in wind up to",
+     "35 m/s"
+    ],
+    [
+     "Stands stopped in wind up to",
+     "70 m/s"
+    ],
+    [
+     "Dry weight",
+     "30,000 kg"
+    ],
+    [
+     "Weight of the foundation",
+     "14,000 kg"
+    ],
+    [
+     "Tilting",
+     "no"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Ships that are at sea most of the time, have free deck space, and sail where it blows from the side: tankers, bulk carriers, ro-ro ships, ferries, general cargo ships. Choose this one when nothing overhead is in the way: no low bridges, and no cranes that must pass over the deck.",
+    "Consider instead: Rotor sail 24 \u00d7 4 m, tilting when the ship passes under bridges, or when cargo is lifted over the deck."
+   ],
+   "where": [
+    "On the centreline, on deck over a bulkhead or strong frames. Keep at least four diameters between two sails, and one height of the superstructure to the wheelhouse. The origin is on the deck in the middle of the foundation. The door faces +Z. Check the view ahead and the air draught at KOB_top."
+   ],
+   "variants": [
+    [
+     "Rotor sail 24 \u00d7 4 m, fixed (this one)",
+     "For ships of 100 to 180 metres. 26.8 m over the deck, up to 175 kN and 220 rpm."
+    ],
+    [
+     "Rotor sail 18 \u00d7 3 m, fixed",
+     "For ships of 70 to 110 metres. 20.4 m over the deck, up to 120 kN and 250 rpm."
+    ],
+    [
+     "Rotor sail 30 \u00d7 5 m, fixed",
+     "For ferries and tankers of 150 metres and more. 33.4 m over the deck, up to 300 kN and 180 rpm."
+    ],
+    [
+     "Rotor sail 35 \u00d7 5 m, fixed",
+     "The largest, for large tankers and ro-ro ships on windy routes. 38.4 m over the deck, up to 350 kN and 180 rpm."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_deck",
+     "Middle of the foundation, on the deck",
+     "mounting",
+     "0, 0, 0",
+     "5920 mm"
+    ],
+    [
+     "KOB_power",
+     "Cables through the deck, from the converter",
+     "power",
+     "-800, 0, 0",
+     "120 mm"
+    ],
+    [
+     "KOB_top",
+     "Highest point: air draught",
+     "clearance",
+     "0, 26,788, 0",
+     "7200 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "1",
+     "Turn the sail"
+    ],
+    [
+     "selector switches",
+     "1",
+     "Lock the sail"
+    ],
+    [
+     "doors and hatches",
+     "1",
+     "Door in the foundation"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.83 MB",
+     "Blender; collection Rotor sail 24 \u00d7 4 m, fixed"
+    ],
+    [
+     "scene.glb",
+     "0.54 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.86 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.08 MB",
+     "From 90 m away: 1,613 triangles, one material"
+    ]
+   ]
+  },
+  "rotor-sail-tilting-24x4": {
+   "id": "rotor-sail-tilting-24x4",
+   "range": "wind",
+   "name": "Rotor sail 24 \u00d7 4 m, tilting",
+   "code": "KV-2302",
+   "summary": "For bulk carriers, three to five in a row. 26.6 m over the deck when it stands, 7.7 m when it is down.",
+   "intro": "The same sail on a hinged foundation. Two hydraulic cylinders lay it flat, pointing aft, in about five minutes. Red bolts lock it when it stands.",
+   "this": "For bulk carriers, three to five in a row. 26.6 m over the deck when it stands, 7.7 m when it is down.",
+   "size": [
+    7200,
+    26618,
+    7200
+   ],
+   "controls": 4,
+   "screens": 0,
+   "triangles_far": 1703,
+   "far_from": 90,
+   "technical": [
+    [
+     "Height of the cylinder",
+     "24.0 m"
+    ],
+    [
+     "Diameter",
+     "4.0 m"
+    ],
+    [
+     "Diameter of the end plate",
+     "7.2 m"
+    ],
+    [
+     "Highest speed",
+     "220 rpm"
+    ],
+    [
+     "Largest force",
+     "175 kN"
+    ],
+    [
+     "Motor",
+     "75 kW"
+    ],
+    [
+     "Motor uses on average",
+     "20 kW"
+    ],
+    [
+     "Height over the deck",
+     "26.62 m"
+    ],
+    [
+     "Runs in wind up to",
+     "35 m/s"
+    ],
+    [
+     "Stands stopped in wind up to",
+     "70 m/s"
+    ],
+    [
+     "Dry weight",
+     "30,000 kg"
+    ],
+    [
+     "Weight of the foundation",
+     "22,000 kg"
+    ],
+    [
+     "Tilting",
+     "yes"
+    ],
+    [
+     "Height when it is down",
+     "7.68 m"
+    ],
+    [
+     "Length when it is down",
+     "30.2 m"
+    ],
+    [
+     "Time to raise or lower",
+     "5 minutes"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Ships that pass under bridges or power lines, load with cranes or grabs from shore, or meet very hard weather. Bulk carriers and coastal cargo ships nearly always need this one.",
+    "Consider instead: Rotor sail 24 \u00d7 4 m, fixed when nothing is ever in the way: lighter and cheaper."
+   ],
+   "where": [
+    "On deck, with a free strip aft of it as long as length_when_down_m says. The sail falls towards +X. Turn the whole model half round to lay it forward instead. The origin is on the deck in the middle of the foundation. Put a rest at KOB_rest. Beside a hatch or along the ship's side, not across hatches."
+   ],
+   "variants": [
+    [
+     "Rotor sail 24 \u00d7 4 m, tilting (this one)",
+     "For bulk carriers, three to five in a row. 26.6 m over the deck when it stands, 7.7 m when it is down."
+    ],
+    [
+     "Rotor sail 18 \u00d7 3 m, tilting",
+     "For coastal cargo ships of 70 to 110 metres. 20.0 m over the deck when it stands, 5.8 m when it is down."
+    ],
+    [
+     "Rotor sail 35 \u00d7 5 m, tilting",
+     "For large ro-ro ships. 38.3 m over the deck when it stands, 9.6 m when it is down."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_deck",
+     "Middle of the foundation, on the deck",
+     "mounting",
+     "0, 0, 0",
+     "5920 mm"
+    ],
+    [
+     "KOB_power",
+     "Cables through the deck, from the converter",
+     "power",
+     "-800, 0, 0",
+     "120 mm"
+    ],
+    [
+     "KOB_hydraulic",
+     "Oil from the tilting hydraulic unit",
+     "hydraulic",
+     "460, 34, 3,020",
+     "40 mm"
+    ],
+    [
+     "KOB_top",
+     "Highest point when upright: air draught",
+     "clearance",
+     "0, 26,620, 0",
+     "7200 mm"
+    ],
+    [
+     "KOB_rest",
+     "Origin of the rest that holds the sail when it is down",
+     "mounting",
+     "22,700, 0, 0",
+     "4000 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "2",
+     "Lower and raise the sail, Turn the sail"
+    ],
+    [
+     "selector switches",
+     "1",
+     "Lock the sail"
+    ],
+    [
+     "sliders and sliding parts",
+     "1",
+     "Locking bolts of the tilting plate"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.92 MB",
+     "Blender; collection Rotor sail 24 \u00d7 4 m, tilting"
+    ],
+    [
+     "scene.glb",
+     "0.80 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "1.14 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.09 MB",
+     "From 90 m away: 1,703 triangles, one material, 1 loose part"
+    ]
+   ]
+  },
+  "lifeboat-free-fall-7-5m": {
+   "id": "lifeboat-free-fall-7-5m",
+   "range": "safety",
+   "name": "Free-fall lifeboat, 7.5 m, 33 persons",
+   "code": "KV-2801",
+   "summary": "For large ships, with a high stern and more people.",
+   "intro": "The crew sits strapped in with their backs to the bow. The helmsman releases the hook, and the boat slides off the stern, dives and comes up with speed away from the ship. A diesel engine drives it at 6 knots.",
+   "this": "For large ships, with a high stern and more people.",
+   "size": [
+    7577,
+    3610,
+    2780
+   ],
+   "controls": 4,
+   "screens": 0,
+   "triangles_far": 1080,
+   "far_from": 30,
+   "technical": [
+    [
+     "Persons",
+     "33"
+    ],
+    [
+     "Length",
+     "7.5 m"
+    ],
+    [
+     "Width",
+     "2.78 m"
+    ],
+    [
+     "Height",
+     "3.2 m"
+    ],
+    [
+     "Highest launch, above the water",
+     "20 m"
+    ],
+    [
+     "Angle of the ramp",
+     "35 degrees"
+    ],
+    [
+     "Speed",
+     "6 knots"
+    ],
+    [
+     "Engine",
+     "22 kW"
+    ],
+    [
+     "Draught",
+     "0.62 m"
+    ],
+    [
+     "Dry weight",
+     "5,100 kg"
+    ],
+    [
+     "Weight with all persons",
+     "7,820 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Cargo ships, one over the stern, with room for everybody on board. It takes the place of a lifeboat on each side. The ship must also have a rescue boat and life rafts that can be launched from both sides.",
+    "Consider instead: Enclosed lifeboat, 7.5 m, 45 persons in Davit for lifeboat, 7.5 m on ships where the stern is not free, and on passenger ships."
+   ],
+   "where": [
+    "On the ramp of the same length: KOB_rail of the boat on KOB_boat of the ramp, bow aft and 35 degrees down. The boat hangs by its gunwale on rollers, with the hull between the beams. Afloat, the origin is at the waterline. The bow is at +x."
+   ],
+   "variants": [
+    [
+     "Free-fall lifeboat, 7.5 m, 33 persons (this one)",
+     "For large ships, with a high stern and more people."
+    ],
+    [
+     "Free-fall lifeboat, 4.9 m, 15 persons",
+     "For coasters with a small crew."
+    ],
+    [
+     "Free-fall lifeboat, 5.9 m, 25 persons",
+     "The most common on cargo ships. Choose it when in doubt."
+    ],
+    [
+     "Free-fall lifeboat for tankers, 7.5 m, 33 persons",
+     "Has pipes that spray water over the whole boat, and air for ten minutes, so that it can go through fire on the sea. Oil, gas and chemical tankers must have this kind."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_lift_aft_2",
+     "Lifting eye aft, one on each side",
+     "mounting",
+     "-3,220, 730, -935",
+     "44 mm"
+    ],
+    [
+     "KOB_lift_aft_1",
+     "Lifting eye aft, one on each side",
+     "mounting",
+     "-3,220, 730, 935",
+     "44 mm"
+    ],
+    [
+     "KOB_lift_forward",
+     "Lifting eye forward",
+     "mounting",
+     "2,775, 1,514, 0",
+     "56 mm"
+    ],
+    [
+     "KOB_rail",
+     "Underside of the rails at the gunwale, middle of the boat. They lie on the rollers of the launching ramp",
+     "mounting",
+     "0, 470, 0",
+     "1335 mm"
+    ],
+    [
+     "KOB_release",
+     "Mouth of the release hook: the holding chain of the ramp",
+     "mounting",
+     "-3,784, 656, 0",
+     "30 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "1",
+     "Turn the propeller"
+    ],
+    [
+     "selector switches",
+     "1",
+     "Slippkrok"
+    ],
+    [
+     "doors and hatches",
+     "2",
+     "Door, aft, Hatch, forward"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.73 MB",
+     "Blender; collection Free-fall lifeboat, 7.5 m, 33 persons"
+    ],
+    [
+     "scene.glb",
+     "0.39 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.65 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.05 MB",
+     "From 30 m away: 1,080 triangles, one material"
+    ]
+   ]
+  },
+  "life-raft-inflated-25-persons": {
+   "id": "life-raft-inflated-25-persons",
+   "range": "safety",
+   "name": "Life raft, inflated, 25 persons",
+   "code": "KV-2813",
+   "summary": "Diameter 4.9 m, two entrances.",
+   "intro": "The raft as it is on the sea: two tubes, a floor, a tent held up by arches, a boarding ramp, lines around it and bags of water below that hold it steady.",
+   "this": "Diameter 4.9 m, two entrances.",
+   "size": [
+    6074,
+    2242,
+    4840
+   ],
+   "controls": 0,
+   "screens": 0,
+   "triangles_far": 836,
+   "far_from": 50,
+   "technical": [
+    [
+     "Persons",
+     "25"
+    ],
+    [
+     "Diameter",
+     "4.9 m"
+    ],
+    [
+     "Height",
+     "1.75 m"
+    ],
+    [
+     "Inflates in",
+     "60 s"
+    ],
+    [
+     "Dry weight",
+     "110 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Scenes after the ship is abandoned, drills, and rescue."
+   ],
+   "where": [
+    "Afloat: the origin is at the waterline."
+   ],
+   "variants": [
+    [
+     "Life raft, inflated, 25 persons (this one)",
+     "Diameter 4.9 m, two entrances."
+    ],
+    [
+     "Life raft, inflated, 6 persons",
+     "Diameter 2.45 m, one entrance."
+    ],
+    [
+     "Life raft, inflated, 100 persons",
+     "Reversible, with a canopy on both sides. Diameter 9.6 m."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_painter",
+     "Painter to the ship",
+     "rope",
+     "2,450, 527, 0",
+     "14 mm"
+    ]
+   ],
+   "control_groups": [],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.45 MB",
+     "Blender; collection Life raft, inflated, 25 persons"
+    ],
+    [
+     "scene.glb",
+     "0.22 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.31 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.04 MB",
+     "From 50 m away: 836 triangles, one material"
+    ]
+   ]
+  },
+  "fire-monitor-1200m3h": {
+   "id": "fire-monitor-1200m3h",
+   "range": "safety",
+   "name": "Fire monitor for ships, 1,200 m\u00b3/h",
+   "code": "KV-2937",
+   "summary": "Throws water or foam about 120 metres. Turns 170 degrees to each side, lifts from 15 degrees below to 70 degrees above level, and changes between a solid jet and spray.",
+   "intro": "Throws water or foam about 120 metres. Turns 170 degrees to each side, lifts from 15 degrees below to 70 degrees above level, and changes between a solid jet and spray.",
+   "this": "",
+   "size": [
+    720,
+    1354,
+    1758
+   ],
+   "controls": 4,
+   "screens": 0,
+   "triangles_far": 561,
+   "far_from": 25,
+   "technical": [
+    [
+     "Water",
+     "1,200 m\u00b3 per hour"
+    ],
+    [
+     "Throws",
+     "120 m"
+    ],
+    [
+     "Pressure",
+     "12 bar"
+    ],
+    [
+     "Inlet",
+     "250 mm"
+    ],
+    [
+     "Rotation degrees",
+     "-170 to 170"
+    ],
+    [
+     "Elevation degrees",
+     "-15 to 70"
+    ],
+    [
+     "Nozzle",
+     "jet and spray"
+    ],
+    [
+     "Emergency hand wheel",
+     "elevation"
+    ],
+    [
+     "Dry weight",
+     "420 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "Tugs, supply ships and rescue ships that fight fire on other ships. Two of them make the class notation Fi-Fi 1.",
+    "Consider instead: Mobile water monitor for 60 m\u00b3 per hour on loose legs, Foam monitor for helideck for a helideck."
+   ],
+   "where": [
+    "On a deckhouse roof, one on each side of the wheelhouse, bolted with its 500 mm foot over the fire main. The nozzle points +Z. Leave room for the barrel to swing, and keep lights and antennas out of the spray. The fire pump that feeds two of them (about 2,400 m\u00b3/h) is not in the library."
+   ],
+   "variants": [],
+   "connections": [
+    [
+     "KOB_main",
+     "Pipe flange in the foot, 250 mm, from the fire pump",
+     "water",
+     "0, 0, 0",
+     "250 mm"
+    ],
+    [
+     "KOB_water_out",
+     "Where the water leaves the nozzle",
+     "water",
+     "0, 1,190, 1,500",
+     "144 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "3",
+     "Turn the monitor, Raise and lower the beam, Hand wheel for emergency elevation"
+    ],
+    [
+     "sliders and sliding parts",
+     "1",
+     "Change between jet and spray"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.41 MB",
+     "Blender; collection Fire monitor for ships, 1,200 m\u00b3/h"
+    ],
+    [
+     "scene.glb",
+     "0.33 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.45 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.04 MB",
+     "From 25 m away: 561 triangles, one material, 2 loose parts"
+    ]
+   ]
+  },
+  "searchlight-led-450mm": {
+   "id": "searchlight-led-450mm",
+   "range": "light",
+   "name": "Searchlight 450 mm, LED",
+   "code": "KV-2501",
+   "summary": "Thirty-seven LEDs, reaches 2,000 m. Large ships, rescue, sailing in ice.",
+   "intro": "Many small LEDs, each in its own reflector, make one narrow beam of 3 degrees. Two motors in the base turn and tilt the head.",
+   "this": "Thirty-seven LEDs, reaches 2,000 m. Large ships, rescue, sailing in ice.",
+   "size": [
+    624,
+    871,
+    480
+   ],
+   "controls": 2,
+   "screens": 0,
+   "triangles_far": 1014,
+   "far_from": 15,
+   "technical": [
+    [
+     "Power",
+     "150 W"
+    ],
+    [
+     "Light output",
+     "12,000 lumen"
+    ],
+    [
+     "Beam angle",
+     "3 degrees"
+    ],
+    [
+     "Reaches with 1 lux",
+     "2,000 m"
+    ],
+    [
+     "Light modules",
+     "37"
+    ],
+    [
+     "Protection",
+     "IP56"
+    ],
+    [
+     "Dry weight",
+     "78 kg"
+    ]
+   ],
+   "technical_note": [
+    "Rounded values for a game: normal for this size of machine, not from a data sheet."
+   ],
+   "when": [
+    "The normal searchlight on a new ship. It lights at once, uses little power, and most of the beam is still there if one LED fails.",
+    "Consider instead: Searchlight, xenon when you need to see further than two kilometres; Searchlight 350 mm, LED and infrared, with camera to see without being seen."
+   ],
+   "where": [
+    "On the wheelhouse roof or the mast, where bow, masts and railings do not throw the light back. The origin is under the base, and the beam goes out along +Z."
+   ],
+   "variants": [
+    [
+     "Searchlight 450 mm, LED (this one)",
+     "Thirty-seven LEDs, reaches 2,000 m. Large ships, rescue, sailing in ice."
+    ],
+    [
+     "Searchlight 250 mm, LED",
+     "Seven LEDs, reaches 900 m. Workboats, small ferries, fishing vessels."
+    ],
+    [
+     "Searchlight 350 mm, LED",
+     "Nineteen LEDs, reaches 1,400 m. Coastal ships, ferries, tugs."
+    ]
+   ],
+   "connections": [
+    [
+     "KOB_supply_cable",
+     "Cable for power and control",
+     "power",
+     "-118, 102, -165",
+     "12 mm"
+    ]
+   ],
+   "control_groups": [
+    [
+     "rotary knobs",
+     "2",
+     "Turn the searchlight, Tilt the searchlight"
+    ]
+   ],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.69 MB",
+     "Blender; collection Searchlight 450 mm, LED"
+    ],
+    [
+     "scene.glb",
+     "0.73 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "1.03 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.05 MB",
+     "From 15 m away: 1,014 triangles, one material"
+    ]
+   ]
+  },
+  "lantern-masthead": {
+   "id": "lantern-masthead",
+   "range": "light",
+   "name": "Masthead lantern, white 225\u00b0",
+   "code": "KV-1309",
+   "summary": "On the centreline, forward. Ships from 50 m carry a second one aft and higher.",
+   "intro": "Lantern as required by the collision regulations. The coloured sector is part of the model.",
+   "this": "On the centreline, forward. Ships from 50 m carry a second one aft and higher.",
+   "size": [
+    140,
+    259,
+    151
+   ],
+   "controls": 0,
+   "screens": 0,
+   "triangles_far": 182,
+   "far_from": 4,
+   "technical": [],
+   "technical_note": [],
+   "when": [
+    "See the table of lights in guides/rules-and-dimensions.md."
+   ],
+   "where": [
+    "Turn the lantern so the middle of its sector points the right way; nothing on the ship may block the sector. On masthead and stern lights the name plate faces the bow. On sidelights it faces outboard, 22.5\u00b0 abaft the beam: guides/choosing-lights.md has the angles."
+   ],
+   "variants": [
+    [
+     "Masthead lantern, white 225\u00b0 (this one)",
+     "On the centreline, forward. Ships from 50 m carry a second one aft and higher."
+    ],
+    [
+     "Port sidelight, red 112.5\u00b0",
+     "Port side, lower than the masthead light, with a black screen inboard."
+    ],
+    [
+     "Starboard sidelight, green 112.5\u00b0",
+     "Starboard side, same height as the port light."
+    ],
+    [
+     "Sternlight, white 135\u00b0",
+     "As near the stern as possible."
+    ],
+    [
+     "All-round light, red",
+     "Two in a vertical line mean \"not under command\"; one at least 2 m above the other."
+    ],
+    [
+     "All-round light, white",
+     "Anchor light forward and aft; also used in signal combinations."
+    ],
+    [
+     "Dual masthead lantern",
+     "Two lights above each other; the upper is the spare."
+    ]
+   ],
+   "connections": [],
+   "control_groups": [],
+   "files": [
+    [
+     "model.blend with textures/",
+     "0.29 MB",
+     "Blender; collection Masthead lantern, white 225\u00b0"
+    ],
+    [
+     "scene.glb",
+     "0.13 MB",
+     "The room"
+    ],
+    [
+     "detail.glb",
+     "0.21 MB",
+     "Close-ups"
+    ],
+    [
+     "far.glb",
+     "0.01 MB",
+     "From 4 m away: 182 triangles, one material"
+    ]
+   ]
+  }
+ },
+ "programs": [
+  {
+   "id": "radar",
+   "name": "Radar",
+   "group": "Navigation",
+   "summary": "Radar picture with AIS and radar targets, bearing line, range ring, echo trails and warning of close approach. On the page \"Try course\" a manoeuvre is tried before it is made. On the page \"Ice\" the ice is shown as a relief, with the easiest way through it.",
+   "use": "On the display in front of the helmsman and the officer of the watch. Every bridge has one, larger ships have two: X-band for detail and S-band for rain. Use \"Try course\" when ships come close: it shows which courses meet a ship or shallow water, and suggests one that does not."
+  },
+  {
+   "id": "chart",
+   "name": "Chart",
+   "group": "Navigation",
+   "summary": "Electronic sea chart (ECDIS) with own ship, route, AIS targets, depths and safety contour. Also route planning and plotters for small boats. Layers can be added: the sea bed as relief, water that is too shallow for this ship now, the current, and the depth ahead on the route. The page \"Boats\" follows the ship's own boats.",
+   "use": "Every ship that sails without paper charts needs two that are independent of each other. Choose the page \"plan\" for the planning table, and a short range for harbour boats. Turn on the layers in narrow and shallow waters, and where the tide runs hard; \"layers\" sets which are on from the start."
+  },
+  {
+   "id": "conning",
+   "name": "Conning",
+   "group": "Navigation",
+   "summary": "Everything needed to handle the ship in one picture: heading, turn, rudder, propulsion, thrusters, speed, wind and depth. The page \"Quay\" shows the last metres to the berth from above, and \"Crossing\" a ferry on her way from quay to quay.",
+   "use": "In the middle of the main console and in the overhead panel, where the pilot and the captain can see it. Also as a small picture on the wing. The page \"Quay\" is for berthing alongside, and comes when the ship has a berth."
+  },
+  {
+   "id": "lookout",
+   "name": "Lookout",
+   "group": "Navigation",
+   "summary": "The view from the bridge with names, distances and the route drawn on it, a close-up of one ship, heat camera and a view all round.",
+   "use": "On a display next to the radar, in the dark, in fog and in narrow waters with traffic. It comes in addition to the radar and the chart, never instead of them. Without a camera it draws the horizon and the land from the heights."
+  },
+  {
+   "id": "alerts",
+   "name": "Alerts",
+   "group": "Alarms and safety",
+   "summary": "All alerts on the ship in one list: alarms first, then warnings and cautions, with advice on what to do.",
+   "use": "One on the bridge as the central alert panel (BAM), and one in the engine control room for the machinery alarms (set source to \"Machinery\")."
+  },
+  {
+   "id": "ais",
+   "name": "AIS",
+   "group": "Navigation",
+   "summary": "Ships around you that send AIS: name, distance, course and closest approach, and what your own ship sends.",
+   "use": "On the AIS unit in the instrument front. The targets are also shown on the radar and the chart."
+  },
+  {
+   "id": "position",
+   "name": "Position",
+   "group": "Navigation",
+   "summary": "Position, speed and course from the satellite receiver, and the way to the next waypoint.",
+   "use": "On the GPS unit. A ship normally has two receivers."
+  },
+  {
+   "id": "speed-log",
+   "name": "Speed log",
+   "group": "Navigation",
+   "summary": "Speed through the water and over the ground, ahead and sideways, and the distance sailed.",
+   "use": "On the speed log unit, and wherever the ship is berthed from."
+  },
+  {
+   "id": "gyro",
+   "name": "Gyrocompass",
+   "group": "Navigation",
+   "summary": "True heading, rate of turn and which compass the ship steers by.",
+   "use": "On the gyro control panel and the gyrocompass itself."
+  },
+  {
+   "id": "autopilot",
+   "name": "Autopilot",
+   "group": "Navigation",
+   "summary": "Heading to steer, heading now, rudder and steering mode.",
+   "use": "On the autopilot in the main console, within reach of the helmsman."
+  },
+  {
+   "id": "repeater",
+   "name": "Repeater",
+   "group": "Navigation",
+   "summary": "One large instrument at a time: heading, speed, rudder, wind, depth or position.",
+   "use": "In the overhead panel, on the wings, in the steering gear room and in the captain\u2019s cabin."
+  },
+  {
+   "id": "echo-sounder",
+   "name": "Echo sounder",
+   "group": "Navigation",
+   "summary": "Depth now, and the bottom you have passed, with alarm limit.",
+   "use": "On the echo sounder in the main console. Also on the display in the wheelhouse of boats that fish."
+  },
+  {
+   "id": "weather",
+   "name": "Weather",
+   "group": "Navigation",
+   "summary": "Wind, air pressure, temperature, waves and sight, with the last day as curves.",
+   "use": "On the weather displays by the helideck and on the bridge."
+  },
+  {
+   "id": "clock",
+   "name": "Clock",
+   "group": "Common",
+   "summary": "Ship\u2019s time and UTC with date.",
+   "use": "On the master clock and the digital wall clocks."
+  },
+  {
+   "id": "radio",
+   "name": "VHF",
+   "group": "Communication",
+   "summary": "Channel or frequency, what it is used for, transmit and receive, and the log of digital calls.",
+   "use": "On every radio: VHF, MF/HF, UHF on deck and aviation radio. Choose with the option \"kind\"."
+  },
+  {
+   "id": "phone",
+   "name": "Telephone",
+   "group": "Communication",
+   "summary": "Extension, who you are talking to and the short numbers on board.",
+   "use": "On the desk telephones."
+  },
+  {
+   "id": "messages",
+   "name": "Messages",
+   "group": "Communication",
+   "summary": "Warnings, forecasts and mail that have come in, with the text of the one you choose.",
+   "use": "On the Navtex receiver, the satellite terminal, the weather fax and the printer. Choose with \"source\"."
+  },
+  {
+   "id": "engine",
+   "name": "Engine",
+   "group": "Machinery",
+   "summary": "Speed, load, pressures and temperatures of one engine or generating set, with the exhaust temperature of each cylinder. The page \"Normal\" compares each value with what is usual at this load, and tells when a value that drifts will reach its limit.",
+   "use": "On the local panel of every engine and generating set, in the engine control room, and on engine displays in boats. Choose the engine with \"engine\" or \"device\". Use \"Normal\" in the engine control room, to find a fault before it becomes an alarm, and \"Bearings\" on the bearing monitoring cabinet of a two-stroke engine."
+  },
+  {
+   "id": "energy",
+   "name": "Energy",
+   "group": "Machinery",
+   "summary": "Where the power comes from and where it goes: batteries, shore, generators, propulsion and the rest of the ship, and how long it lasts. The page \"Voyage\" shows the charge on arrival for every speed.",
+   "use": "On the energy management panel on the bridge and in the control room of electric and hybrid ships. Use \"Voyage\" before departure and when the plan changes, to choose a speed the battery can keep."
+  },
+  {
+   "id": "battery",
+   "name": "Battery",
+   "group": "Machinery",
+   "summary": "Charge, power, voltage and cell temperature of the batteries.",
+   "use": "On the battery cabinets, the battery management cabinet and the emergency panel outside the battery room."
+  },
+  {
+   "id": "converter",
+   "name": "Converter",
+   "group": "Machinery",
+   "summary": "Power in and out of a converter, inverter or rectifier, with load and temperature.",
+   "use": "On frequency converters for propulsion, thrusters, hotel load, charging and shore power."
+  },
+  {
+   "id": "breaker",
+   "name": "Breaker",
+   "group": "Machinery",
+   "summary": "Breaker open or closed, the three currents, voltage, and why it tripped.",
+   "use": "On the protection relay in every switchboard cubicle with a large breaker."
+  },
+  {
+   "id": "process",
+   "name": "Machine",
+   "group": "Machinery",
+   "summary": "A machine as a diagram with its values and limits: pumps, coolers, separators, ventilation and treatment units.",
+   "use": "On the panel of every machine that has no program of its own. Describe the machine in bindings/devices.json."
+  },
+  {
+   "id": "readout",
+   "name": "Reading",
+   "group": "Common",
+   "summary": "One or a few large numbers with unit and limits.",
+   "use": "On sensors, meters, name panels and every small display that shows a level, temperature, flow, voltage or draught."
+  },
+  {
+   "id": "propulsion",
+   "name": "Propulsion",
+   "group": "Steering and propulsion",
+   "summary": "What is ordered with the lever and what the propeller gives, for one or two shafts or a thruster. Ships that have accepted a power limit or have fins get a page for each.",
+   "use": "On the propulsion levers, the propulsion panel in the engine control room and the thruster panels. Set \"kind\" to \"thruster\" for a thruster, \"units\" for all pods and thrusters on a plan of the ship, and \"jets\" for waterjets."
+  },
+  {
+   "id": "station",
+   "name": "Station",
+   "group": "Common",
+   "summary": "What is connected to a computer, field station or switch, and whether it answers.",
+   "use": "On field stations, servers, racks, broadband and picture switches."
+  },
+  {
+   "id": "fire",
+   "name": "Fire",
+   "group": "Alarms and safety",
+   "summary": "Fire detection on a plan of the ship, zone by zone, with what the detectors say.",
+   "use": "On the fire panel on the bridge, the repeater in the control room and the panel at the gangway."
+  },
+  {
+   "id": "gas",
+   "name": "Gas",
+   "group": "Alarms and safety",
+   "summary": "Gas and oxygen in every room that is measured.",
+   "use": "On the gas detection panel, and next to the entrance to holds, battery rooms and rooms with gas pipes."
+  },
+  {
+   "id": "water-ingress",
+   "name": "Water ingress",
+   "group": "Alarms and safety",
+   "summary": "Water where there should be none: holds, bilges and rooms below the waterline.",
+   "use": "On the water ingress panel on the bridge of bulk carriers and other single-hold cargo ships."
+  },
+  {
+   "id": "watch",
+   "name": "Bridge watch",
+   "group": "Alarms and safety",
+   "summary": "Time left before the officer on watch must show that he is awake, and who is called next.",
+   "use": "On the bridge watch alarm (BNWAS), and in the engine room as a dead man alarm with \"kind\" set to \"engine\"."
+  },
+  {
+   "id": "ballast",
+   "name": "Ballast",
+   "group": "Cargo and stability",
+   "summary": "Level in every ballast tank on a plan of the ship, open valves, pumps, heel and trim.",
+   "use": "On the ballast panel on the bridge, the cargo control desk and the ballast valve cabinet."
+  },
+  {
+   "id": "loading",
+   "name": "Stability",
+   "group": "Cargo and stability",
+   "summary": "Loading computer: cargo, draught, trim, stability curve and how hard the hull is loaded. The page \"Trim\" shows what the trim costs in power.",
+   "use": "On the loading computer in the cargo office or on the bridge of cargo ships."
+  },
+  {
+   "id": "cargo",
+   "name": "Cargo",
+   "group": "Cargo and stability",
+   "summary": "Loading and unloading: holds, amount, rate and time left. With \"kind\" set to \"reefer\": temperature in every refrigerated container. The page \"Layers\" shows the density of liquid gas from bottom to top. With \"kind\" set to \"crane\": load, radius and the load curve of one crane.",
+   "use": "On the unloading desk, the cargo control desk, the panel for refrigerated containers and in the cab of every crane."
+  },
+  {
+   "id": "winch",
+   "name": "Winch",
+   "group": "Cargo and stability",
+   "summary": "Length out, pull and speed of one chain, wire or warp.",
+   "use": "On anchor panels, tow winches, trawl winches and at the anchor on deck. Choose with \"winch\". Set \"view\" to \"tow\" for the tow behind the ship and \"trawl\" for the two warps and the net, on a larger display."
+  },
+  {
+   "id": "camera",
+   "name": "Cameras",
+   "group": "Common",
+   "summary": "Pictures from the cameras, one large or four together.",
+   "use": "On the camera display on the bridge, in the control room, at the wells and pens, and ashore."
+  },
+  {
+   "id": "recorder",
+   "name": "Voyage recorder",
+   "group": "Common",
+   "summary": "Whether the voyage data or voices are being recorded, from which sources, and how much space is left.",
+   "use": "On the voyage data recorder panel and the voice recorder."
+  },
+  {
+   "id": "dp",
+   "name": "Dynamic positioning",
+   "group": "Steering and propulsion",
+   "summary": "Holding the ship in one place: distance from the wanted position, heading, thrusters, wind and the position references.",
+   "use": "On the DP control panel and the DP console of offshore ships, and wherever a ship lies still without anchor. Use the page \"references\" on the second display. \"Lines\" shows the pull in the mooring lines of a ship or platform that is anchored, \"Alert\" the coloured status that everyone on board sees."
+  },
+  {
+   "id": "helideck",
+   "name": "Helideck",
+   "group": "Alarms and safety",
+   "summary": "How much the helicopter deck moves, the wind over it, and whether it is open for landing.",
+   "use": "On the helideck monitoring cabinet and the operator\u2019s station. Pages for movement and wind."
+  },
+  {
+   "id": "fleet",
+   "name": "Fleet",
+   "group": "Common",
+   "summary": "The ships of the company on a chart, with what they are doing and how much energy they have left.",
+   "use": "In the shore control centre and on the tablet that is carried around."
+  },
+  {
+   "id": "wind-assist",
+   "name": "Rotor sails",
+   "group": "Steering and propulsion",
+   "summary": "What the rotor sails give: speed and direction of each, the push ahead, the power saved at the propeller, and the wind they work in. The page \"Wind\" shows what they would save on every course in the wind that blows now.",
+   "use": "On the rotor sail panel on the bridge, on the control cabinet, and on the local stand by each sail (set \"sail\"). It can be chosen on the large displays too. Use \"Wind\" when the route is planned or changed."
+  },
+  {
+   "id": "emissions",
+   "name": "Emissions",
+   "group": "Machinery",
+   "summary": "What goes out through the funnel: each gas against its limit, and how much carbon dioxide the voyage has cost.",
+   "use": "On the emission analyser, in the engine control room and ashore. Gases without a limit where the ship is now have no line."
+  },
+  {
+   "id": "condition",
+   "name": "Condition",
+   "group": "Machinery",
+   "summary": "The health of motors, pumps, gears and thrusters, found from vibration, and what to do with the one that is getting worse.",
+   "use": "On the condition monitoring cabinet, in the engine control room and ashore. Press a machine to see its vibration."
+  }
+ ],
+ "categories": [
+  {
+   "title": "Navigation",
+   "count": 28,
+   "description": "Radar controls, compass, position, echo sounder, log, chart planning, gauges for wind and turning"
+  },
+  {
+   "title": "Steering and propulsion control",
+   "count": 29,
+   "description": "Levers, wheel, autopilot, rudder panels and indicators, thruster controls, dynamic positioning"
+  },
+  {
+   "title": "Radio and communication",
+   "count": 17,
+   "description": "VHF, MF/HF, satellite, intercom, telephones, loudspeakers, broadband"
+  },
+  {
+   "title": "Consoles and seats",
+   "count": 56,
+   "description": "Bridge console modules, corners, islands, round and slim desks, display walls, classic bench, wheel and telegraph on pedestals, overhead panels, wing and side consoles, chairs"
+  },
+  {
+   "title": "Displays, video and recording",
+   "count": 28,
+   "description": "Displays, touch panels, cameras, video wall, voyage data recorder, clocks, racks, fixed recorder capsule, sensor cabinet"
+  },
+  {
+   "title": "Alarm and watch",
+   "count": 12,
+   "description": "Bridge watch alarm, central alerts, engineer call, sick bay call, watch call touch panel"
+  },
+  {
+   "title": "Automation and engine control",
+   "count": 46,
+   "description": "Energy and power management, engine control room desk, mimic boards, local panels, motor starters, I/O cabinets, electric fuel actuator"
+  },
+  {
+   "title": "Switchboards and power distribution",
+   "count": 25,
+   "description": "AC and DC switchboards, transformers, emergency power, distribution boxes, sockets"
+  },
+  {
+   "title": "Battery, propulsion and shore power",
+   "count": 24,
+   "description": "Battery racks, converters, propulsion motors, charging, shore power, battery houses for the deck"
+  },
+  {
+   "title": "Fire, gas and emergency",
+   "count": 32,
+   "description": "Detectors, alarm panels, water mist, gas extinguishing, emergency stops, escape signs, EPIRB"
+  },
+  {
+   "title": "Cargo, tank and stability",
+   "count": 27,
+   "description": "Ballast, tank gauging, remote valves, panels for hatches, cargo weighing, loading computer, LNG fuel tank and bunker station"
+  },
+  {
+   "title": "Sensors and field devices",
+   "count": 34,
+   "description": "Gauges, level, flow, temperature and pressure sensors, wireless gateway, overfill radar, submersible level sensor"
+  },
+  {
+   "title": "Mast, antennas and sound",
+   "count": 24,
+   "description": "Radar antennas, whip antennas, satellite domes, wind sensors, whistle, wipers"
+  },
+  {
+   "title": "Pumps, cooling and ventilation",
+   "count": 26,
+   "description": "Pumps, heat exchangers, strainers, compressor, chiller, fans, fire damper, bilge separator, large ballast pump, fresh water generator, sewage plant, incinerator"
+  },
+  {
+   "title": "Steering gear and deck machinery",
+   "count": 19,
+   "description": "Windlass, winches, davit, crane, thruster, steering gear, hydraulic unit, excavator controls, windlass interconnection"
+  },
+  {
+   "title": "Small craft",
+   "count": 24,
+   "description": "Helm dashes and open console, jockey seats, chart plotters, outboard and waterjet controls, engine displays, trim, kill cord"
+  },
+  {
+   "title": "Fishing, aquaculture and offshore",
+   "count": 23,
+   "description": "Trawl, sonar, wellboat, fish farm, fire monitors, DP console, trawl wire guide, net sounder boom, block davit, spooling gear"
+  },
+  {
+   "title": "Shore, autonomy and training",
+   "count": 12,
+   "description": "Charging tower, automatic mooring, shore control desk, autonomy sensors, simulator, boat on a moving platform, control box for a desk"
+  },
+  {
+   "title": "Helideck and weather",
+   "count": 31,
+   "description": "Helideck status, lights, radio and foam, wind, cloud, visibility, waves and current"
+  },
+  {
+   "title": "Engines, gears and propulsion",
+   "count": 57,
+   "description": "Main engines from boat diesels to two-stroke, dual fuel, generating sets, outboards, hybrid drives, gears, shafts, propellers, azimuth thruster, shaft generator, exhaust cleaning, steam boiler, starting air, methanol supply and bunkering, fuel and lubricating oil systems"
+  },
+  {
+   "title": "Propellers, rudders and stabilisers",
+   "count": 53,
+   "description": "Fixed, high-skew, nozzle, workboat, ice and contra-rotating propellers, nozzles, stern tubes, rudders of seven kinds, large steering gear, fin and gyro stabilisers, bilge keels, anodes, fin that slides in"
+  },
+  {
+   "title": "Anchoring and mooring",
+   "count": 74,
+   "description": "Mooring winches, anchor windlasses, capstans, towing winch and hook, bollards, cleats, chocks, fairleads, chain stoppers, hawse pipes, anchors for ships and for permanent moorings, chain, rope, wire, buoys, line monitoring, quay bollards, release hooks, fenders"
+  },
+  {
+   "title": "Wind-assisted propulsion",
+   "count": 19,
+   "description": "Rotor sails (Flettner rotors) in four sizes, fixed and tilting, rests, drive unit, bridge panel, control cabinet, converter, brake resistor, tilting hydraulics, deck stand, wind lidar"
+  },
+  {
+   "title": "Hatches, cranes and grabs",
+   "count": 53,
+   "description": "Hatch covers of twelve kinds from single pull to folding, telescopic and Frisian covers for river vessels, coamings, lifting sling and rests for covers, deck cranes from 6 to 250 t, gantries on the coaming, cargo excavator, grabs, container spreader, stores crane, overhead crane for the engine room"
+  },
+  {
+   "title": "Lighting and navigation lights",
+   "count": 88,
+   "description": "Searchlights, floodlights, deck lights, engine room lights, classic brass lights, navigation lanterns, Suez Canal light, signalling lamps, light panels"
+  },
+  {
+   "title": "Cargo handling and self-unloading",
+   "count": 63,
+   "description": "Excavators, electric and diesel, that unload sand and gravel, gantries and rails, grabs and buckets, cargo deck crane, hoppers, conveyors along the deck and under the holds, elevators, discharge booms, quay hopper and stacker, loader for the hold"
+  },
+  {
+   "title": "Containers and cargo securing",
+   "count": 51,
+   "description": "Containers of ten kinds, twistlocks, stacking cones, foundations, D-rings, lashing rods, turnbuckles, cross lashings, lashing bridge, cell guides, chains, straps, trailer trestle, chocks, timber stanchions"
+  },
+  {
+   "title": "Life-saving equipment",
+   "count": 43,
+   "description": "Free-fall lifeboats with ramps, davit-launched lifeboats with davits, rescue boats, life rafts, evacuation slide, lifebuoys, lifejackets, immersion suits, line thrower, flares, stretcher, first aid, eyewash"
+  },
+  {
+   "title": "Firefighting equipment",
+   "count": 32,
+   "description": "Hydrants, hose cabinets and reels, nozzles, foam, extinguishers by hand and on wheels, fireman's outfit, breathing apparatus, escape device, fire plan, mist lance and water monitor for containers"
+  },
+  {
+   "title": "Boarding and access",
+   "count": 24,
+   "description": "Accommodation ladders of 9, 12 and 21 m with winch, gangways with net, bulwark ladder, pilot ladders with reel and magnets, embarkation ladder, scramble net, personnel basket"
+  },
+  {
+   "title": "Waterjets, pods and other drives",
+   "count": 24,
+   "description": "Waterjets of 400 and 1,800 kW with steering nozzle and reversing bucket, booster jet, podded electric drives, cycloidal propellers with guard, sterndrives with one or two propellers and electric; large azimuth thrusters, retractable, swing-up and rim-driven thrusters, tiltable tunnel thrusters"
+  },
+  {
+   "title": "Offshore and towing deck",
+   "count": 33,
+   "description": "Anchor-handling, storage, escort and tugger winches, shark jaw, towing pins, stern rollers, cargo rail and rail crane, dry bulk tanks, anchor launching arm, compact jaw and pins, chain carriage, chain wheel changer, spooling sheave, cargo securing winch, hose hooks"
+  },
+  {
+   "title": "Launch, recovery and transfer at sea",
+   "count": 23,
+   "description": "ROV and AUV with launching frames, stern A-frame, transfer masts and hose reel for ships under way, skid pallets, seismic winches, corer crane and davits, module handling tower, transfer mast and winch in containers, seismic air manifold"
+  },
+  {
+   "title": "Doors, windows and linings",
+   "count": 23,
+   "description": "Cabin doors, fire doors, wet unit doors and weathertight doors in both hands, cabin windows with blackout blind, wall panels, corner posts, skirting, ceiling panels and hatch, handrail, door sign"
+  },
+  {
+   "title": "Cabins, mess and sanitary",
+   "count": 32,
+   "description": "Berths, bunk, wardrobe, desk, chairs, sofa, shelf, small refrigerator, vacuum toilet, washbasin, shower, complete bathroom, mess table and bench, coffee station, cabin ventilation, light switch, socket"
+  },
+  {
+   "title": "Galley and laundry",
+   "count": 8,
+   "description": "Galley range with sea rails, combi oven, hood, refrigerator, sink bench, dishwasher, washing machine, tumble dryer"
+  },
+  {
+   "title": "Signs and markings",
+   "count": 20,
+   "description": "What carries a sign: projecting, angled and ceiling signs, door signs, gangway board, launching board, escape plan, muster list, glowing guidance strips, hazard marking, pipe marker, valve tag, lockout tag, garbage sorting. The 416 signs themselves, in Norwegian and English, are in `signs/`"
+  },
+  {
+   "title": "Hold and tank fittings",
+   "count": 19,
+   "description": "Ventilators for holds and hatch covers, hold fan, air pipe heads, sounding pipe, access hatch, hold ladders, manhole, bilge well, loading port, grain bulkhead, tween deck, hold cleaning gun, dehumidifier"
+  },
+  {
+   "title": "Exhaust and ballast treatment",
+   "count": 9,
+   "description": "Exhaust gas scrubbers, bypass damper, wash water unit, ballast water filter, UV reactor, lamp cabinet, compact ballast treatment"
+  },
+  {
+   "title": "LNG fuel systems",
+   "count": 6,
+   "description": "LNG tank of 300 m\u00b3, tank connection space, vaporiser, glycol unit, vent mast, nitrogen generator"
+  },
+  {
+   "title": "Tanker cargo systems",
+   "count": 14,
+   "description": "Cargo pumps, hydraulic unit, manifold, pressure and vacuum valves, inert gas, tank cleaning machines, tank hatch, sampling valve, cargo heater"
+  },
+  {
+   "title": "Ramps, flood doors and road vehicles",
+   "count": 12,
+   "description": "Stern ramp, side ramp, bow doors with ramp, flood control door for the vehicle deck, and road vehicles: cars, semi-trailers and terminal tractor"
+  }
+ ]
+}

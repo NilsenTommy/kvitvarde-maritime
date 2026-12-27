@@ -1,0 +1,80 @@
+{
+ "bridge": {
+  "title": "Bridge and navigation",
+  "lead": "Desks, displays, seats and instruments that share one shape: a charcoal body with a white cap along the top.",
+  "ids": [
+   "console-main",
+   "display-24",
+   "touch-panel-15",
+   "emergency-management-table-55",
+   "operator-seat-arm-consoles",
+   "radar-control-panel",
+   "magnetic-compass-binnacle",
+   "engine-telegraph-pedestal"
+  ]
+ },
+ "machinery": {
+  "title": "Engines and power",
+  "lead": "Main engines, generating sets and reduction gears with named connection points for shaft, exhaust, fuel and water.",
+  "ids": [
+   "engine-medium-speed-8-3200kw",
+   "engine-low-speed-6-10700kw",
+   "generating-set-500kw",
+   "gearbox-reduction-5500kw"
+  ]
+ },
+ "propulsion": {
+  "title": "Propulsion and steering",
+  "lead": "Propellers, rudders, thrusters and waterjets that line up with the gear and shaft.",
+  "ids": [
+   "azimuth-thruster-1000kw",
+   "propeller-controllable-pitch-4-2m",
+   "rudder-flap-6-4m2",
+   "waterjet-1800kw"
+  ]
+ },
+ "mooring": {
+  "title": "Anchoring and mooring",
+  "lead": "Winches, windlasses and ground tackle that join at connection points.",
+  "ids": [
+   "mooring-winch-hydraulic-500kn",
+   "anchor-windlass-hydraulic-102mm",
+   "anchor-stockless-high-holding-4900kg",
+   "anchor-handling-winch-4000kn"
+  ]
+ },
+ "cargo": {
+  "title": "Cargo handling",
+  "lead": "Cranes, excavators and hatch covers with their full range of movement.",
+  "ids": [
+   "excavator-50t-electric",
+   "deck-crane-30t-26m",
+   "hatch-cover-folding-20x18-4m"
+  ]
+ },
+ "wind": {
+  "title": "Wind-assisted propulsion",
+  "lead": "Fixed and tilting rotor sails with drive, controls and bridge panel.",
+  "ids": [
+   "rotor-sail-24x4",
+   "rotor-sail-tilting-24x4"
+  ]
+ },
+ "safety": {
+  "title": "Life-saving and firefighting",
+  "lead": "Boats, rafts and fire equipment for deck and boat stations.",
+  "ids": [
+   "lifeboat-free-fall-7-5m",
+   "life-raft-inflated-25-persons",
+   "fire-monitor-1200m3h"
+  ]
+ },
+ "light": {
+  "title": "Lighting",
+  "lead": "Searchlights, floodlights and navigation lanterns with light data for the game engine.",
+  "ids": [
+   "searchlight-led-450mm",
+   "lantern-masthead"
+  ]
+ }
+}
