@@ -20,7 +20,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.55rem;letter-spacing:.06em;color:#fff;text-decoration:none}
 .logo svg{width:34px;height:34px}
 .logo small{font-size:1rem;letter-spacing:.02em;color:#B9C6C6;font-weight:500}
-nav{display:flex;gap:1.6rem;flex-wrap:wrap}
+nav{display:flex;gap:.4rem 1.6rem;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none;padding:.2rem 0;border-bottom:3px solid transparent}
 nav a:hover,nav a[aria-current]{border-color:#3FB7A2}
 .hero{background:var(--ink);color:#fff}

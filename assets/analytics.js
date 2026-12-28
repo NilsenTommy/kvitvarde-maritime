@@ -1,4 +1,4 @@
-/* PostHog (EU): page views, PDF downloads and enquiry clicks. Cookieless: nothing is stored in the browser,
+/* PostHog (EU): page views, PDF downloads, store and enquiry clicks. Cookieless: nothing is stored in the browser,
    PostHog counts visitors with a hash it makes on the server (needs "Cookieless tracking" on in the project). */
 (function () {
   if (/^(localhost|127\.|\[::1\])/.test(location.hostname)) return;
@@ -19,6 +19,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]'); if (!a || !window.posthog || !window.posthog.capture) return;
     if (/\.pdf$/.test(a.pathname)) window.posthog.capture('pdf_downloaded', { file: a.pathname.split('/').pop() });
+    else if (a.hostname === 'www.cgtrader.com') window.posthog.capture('store_clicked', { from: location.pathname });
     else if (/\/issues\/new/.test(a.href)) window.posthog.capture('enquiry_clicked', { product: new URL(a.href).searchParams.get('title') || 'general' });
   });
 })();
