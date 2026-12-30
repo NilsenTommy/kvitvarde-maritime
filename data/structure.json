@@ -1,0 +1,47 @@
+{
+ "lines": {
+  "today": {"title": "Kvitvarde Today", "years": "From about 2010", "lead": "Dark built-in desks with one white cap along the top, and soft curves down to lower sections.", "picture": "bridge-coastal-cargo",
+   "traits": [["Body", "Charcoal desks and cabinets, light grey covers inside the ship"], ["Edge", "One white cap that follows the top and curves down where the desk gets lower"], ["On deck", "White carries, blue drives, yellow warns, and one white line runs around the blue steel"], ["For the hand", "Red on what you take hold of on deck"], ["Displays", "Flat screens that run the Kvitvarde display software"]],
+   "fits": "New ships, and older ships with a rebuilt bridge or engine control room."},
+  "grey": {"title": "Heritage Grey", "years": "About 1970 to 1998", "lead": "Blue-grey steel desks with an oak edge, round black dials and square lit keys. A kit of parts on one grid.", "picture": "heritage-grey-bridge-standby-vessel",
+   "traits": [["Body", "Empty desks, corners, risers and overhead panels in blue-grey steel, or with oak doors"], ["Edge", "Oak along the front"], ["Inserts", "Panels that fill bays of 200 × 240 mm, so any insert fits any desk with enough bays"], ["For the hand", "Black ball levers and square lit keys"], ["Instruments", "Round black dials; radios in olive green"]],
+   "fits": "Ferries, supply and standby vessels, tugs and workboats built between about 1970 and 1998."},
+  "green": {"title": "Heritage Green", "years": "About 1945 to 1985", "lead": "Pale green hammered paint, black bakelite and white dials. Finished units that stand on their own.", "picture": "@heritage-switchboard-generator,heritage-engine-control-console,heritage-steering-stand-autopilot,heritage-radar-hood-12in,heritage-engine-telegraph-pillar",
+   "traits": [["Body", "Pale green paint, hammered on sheet metal and smooth on castings"], ["Edge", "One polished metal strip along the top edge and between panels"], ["Instruments", "White dials with black pointers in black bakelite frames"], ["For the hand", "Black bakelite, or varnished teak on wheels and handrails"], ["Name plate", "Etched brass, riveted in each corner"]],
+   "fits": "Cargo ships, tankers and passenger ships built between about 1945 and 1985, and museum ships."}
+ },
+ "departments": {
+  "bridge": {"title": "Bridge and navigation", "lead": "Desks, seats, controls, radios and displays for the wheelhouse and the radio room.", "picture": "bridge-coastal-cargo",
+   "categories": ["consoles-and-seats", "navigation", "steering-and-propulsion-control", "radio-and-communication", "displays-video-and-recording", "alarm-and-watch", "heritage-bridge-grey", "heritage-bridge", "heritage-radio"]},
+  "propulsion": {"title": "Engines and propulsion", "lead": "Main engines, gears, propellers, rudders and sails, and the systems around them.", "picture": "room-main-engine",
+   "categories": ["engines-gears-and-propulsion", "propellers-rudders-and-stabilisers", "waterjets-pods-and-drives", "wind-assisted-propulsion", "pumps-cooling-and-ventilation", "lng-fuel-systems", "exhaust-and-ballast-treatment"]},
+  "power": {"title": "Power and automation", "lead": "Switchboards, batteries, engine control rooms and the sensors that feed them.", "picture": "room-engine-control",
+   "categories": ["automation-and-engine-control", "switchboards-and-power-distribution", "battery-propulsion-and-shore-power", "sensors-and-field-devices", "heritage-engine-control"]},
+  "deck": {"title": "Deck, anchoring and mooring", "lead": "Winches, windlasses, anchors and steering gear.", "picture": "mooring-forecastle",
+   "categories": ["anchoring-and-mooring", "steering-gear-and-deck-machinery"]},
+  "cargo": {"title": "Cargo", "lead": "Hatches, cranes, conveyors, containers, tanks and ramps.", "picture": "cargo-deck-bulk-carrier",
+   "categories": ["hatches-cranes-and-grabs", "cargo-handling-and-self-unloading", "cargo-securing", "hold-and-tank-fittings", "tanker-cargo-systems", "cargo-tank-and-stability", "ramps-and-vehicles"]},
+  "safety": {"title": "Safety and access", "lead": "Lifeboats, firefighting, alarms, gangways and ladders.", "picture": "boat-deck-passenger-ship",
+   "categories": ["life-saving-equipment", "firefighting-equipment", "fire-gas-and-emergency", "boarding-and-access"]},
+  "lights": {"title": "Lights, mast and signs", "lead": "Lanterns, searchlights, antennas, helideck equipment and sign holders.", "picture": "lighting-hall",
+   "categories": ["lighting-and-navigation-lights", "mast-lights-and-sound", "helideck-and-weather", "signs-and-markings"]},
+  "interior": {"title": "Accommodation and workshop", "lead": "Doors, linings, cabins, galley, office and workshop.", "picture": "cabin-single",
+   "categories": ["cabins-mess-and-sanitary", "doors-windows-and-linings", "galley-and-laundry", "workshop-and-office"]},
+  "special": {"title": "Offshore, fishing and small craft", "lead": "Towing decks, subsea launching, trawling, small boats and shore stations.", "picture": "anchor-handling-working-deck",
+   "categories": ["offshore-and-towing-deck", "launch-recovery-and-transfer", "fishing-aquaculture-and-offshore", "small-craft", "shore-autonomy-and-training"]}
+ },
+ "category_lines": {"heritage-bridge": "green", "heritage-engine-control": "green", "heritage-radio": "green", "heritage-bridge-grey": "grey"},
+ "category_titles": {"heritage-bridge": "Heritage Green bridge", "heritage-engine-control": "Heritage Green engine control", "heritage-radio": "Heritage Green radio room", "heritage-bridge-grey": "Heritage Grey bridge kit"},
+ "category_pictures": {"heritage-bridge-grey": "heritage-grey-desk-1200-oak", "displays-video-and-recording": "camera-dome", "navigation": "magnetic-compass-binnacle", "steering-and-propulsion-control": "azimuth-lever-ring", "switchboards-and-power-distribution": "ac-generator-panel", "sensors-and-field-devices": "pressure-gauge", "steering-gear-and-deck-machinery": "steering-gear-rotary-vane", "doors-windows-and-linings": "door-cabin-b15-left", "pumps-cooling-and-ventilation": "pump-250m3h", "automation-and-engine-control": "control-desk-4", "small-craft": "centre-console-open", "fishing-aquaculture-and-offshore": "trawl-winch-electric-450kn", "mast-lights-and-sound": "radar-antenna-x-8ft", "cabins-mess-and-sanitary": "berth-bunk-double", "propellers-rudders-and-stabilisers": "propeller-controllable-pitch-4-2m", "hatches-cranes-and-grabs": "deck-crane-30t-26m", "battery-propulsion-and-shore-power": "battery-section-8"},
+ "rooms": {
+  "ship-bridges": {"title": "Ship bridges", "ids": ["bridge-coastal-cargo", "bridge-straight-row", "bridge-corner", "bridge-centre-island", "bridge-display-wall", "bridge-islands", "bridge-slim-tables", "bridge-cockpit", "bridge-classic", "bridge-separate-stations", "bridge-double-ended-ferry", "bridge-passenger", "bridge-offshore", "bridge-tug", "bridge-tug-open", "bridge-rescue", "bridge-workboat"]},
+  "heritage-bridges": {"title": "Heritage bridges", "ids": ["heritage-grey-bridge-standby-vessel", "heritage-grey-bridge-coastal-ferry", "heritage-grey-bridge-small-workboat"]},
+  "wheelhouses": {"title": "Small craft wheelhouses", "ids": ["bridge-pilot-boat", "bridge-rescue-craft", "bridge-patrol-boat", "bridge-small-workboat", "bridge-small-fishing-boat", "bridge-open-boat"]},
+  "machinery": {"title": "Engine and technical rooms", "ids": ["room-main-engine", "room-engine-control", "room-switchboard-and-battery", "room-machinery", "exhaust-and-ballast-treatment-room", "lng-fuel-system-deck", "stern-arrangements"]},
+  "cargo-decks": {"title": "Cargo decks and holds", "ids": ["cargo-deck-coaster", "cargo-deck-bulk-carrier", "cargo-deck-product-tanker", "cargo-deck-inland-vessel", "container-deck", "hatch-fittings-bulk-carrier", "hold-multi-purpose-ship", "room-cargo-and-tank", "self-unloading-deck", "self-unloading-deck-large", "self-unloading-deck-belt", "self-unloading-deck-narrow", "self-unloading-deck-narrow-at-sea", "self-unloading-deck-16m", "self-unloading-gravity", "quay-receiving"]},
+  "working-decks": {"title": "Working decks and safety stations", "ids": ["mooring-forecastle", "deck-machinery", "anchor-handling-working-deck", "research-ship-aft-deck", "rotor-sail-deck", "stern-with-free-fall-lifeboat", "boat-deck-passenger-ship", "boarding-side", "room-safety-and-communication", "mast-and-roof", "helideck", "shore-quay-and-control-centre"]},
+  "living": {"title": "Accommodation", "ids": ["cabin-single", "mess-and-galley", "passage-and-laundry"]},
+  "halls": {"title": "Whole ranges side by side", "ids": ["engine-hall", "propeller-and-rudder-hall", "thruster-hall", "waterjet-pod-and-drive-hall", "anchoring-and-mooring-hall", "hatch-cover-hall", "hatch-crane-and-grab-hall", "excavator-hall", "conveyor-hall", "cargo-securing-hall", "safety-equipment-hall", "lighting-hall", "signs-and-markings-hall", "interior-hall", "working-deck-and-energy-hall", "offshore-and-fishing-hall", "small-craft-fishing-and-offshore"]}
+ },
+ "room_text": {"hatch-cover-hall": "Newer hatch covers on their coamings, closed, with the twin gantry, sling and rests."}
+}
