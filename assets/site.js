@@ -14,7 +14,7 @@
     narrow.oninput = function () {
       var t = terms(narrow.value), n = 0;
       cards.forEach(function (c) { var ok = t.every(function (x) { return c[1].indexOf(x) >= 0; }); c[0].hidden = !ok; n += ok; });
-      all('.group').forEach(function (g) { g.hidden = !$('figure:not([hidden])', g); });
+      all('.group').forEach(function (g) { g.hidden = !$('figure:not([hidden]), .item:not([hidden])', g); });
       $('.none').hidden = n > 0;
     };
   }
