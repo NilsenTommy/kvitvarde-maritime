@@ -12,13 +12,14 @@ S = json.load(open(root / 'data/structure.json'))
 
 def text(s):
     """Markdown to plain text. A model id becomes {{id}}: a link on the page, the product name in a PDF file."""
+    s = re.sub(r'\s*See [^.]*\[?`?guides/[^.]*(\.md[^.]*)*\.?$', '', s)
     s = re.sub(r'\[`?([^\]`]+)`?\]\([^)]*\)', r'\1', s).replace('`', '').replace('**', '')
     return re.sub(r'(?<![\w{-])([a-z0-9]+(?:-[a-z0-9.]*[a-z0-9])+)(?![\w-])', lambda m: '{{%s}}' % m[1] if m[1] in M else m[1], s).strip()
 def public(s):
     """Leaves out sentences that point to files only the library's own users have."""
     return ' '.join(x for x in re.split(r'(?<=[.:!?])\s+(?=[A-Z\[`*])', s) if not re.search(r'guides?/|\.md\b(?!\))|kvitvarde\.py', re.sub(r'\]\([^)]*README\.md[^)]*\)', ']', x)))
 def rows(block, text=text):
-    r = [[text(c) for c in l.strip().strip('|').split('|')] for l in block.splitlines() if l.startswith('|')]
+    r = [[text(public(c)) for c in l.strip().strip('|').split('|')] for l in block.splitlines() if l.startswith('|')]
     return [x for x in r if not set(''.join(x)) <= set('-: ')]
 def product(i, m):
     head, *parts = re.split(r'^## ', (lib / m['path'] / 'README.md').read_text(), flags=re.M)
