@@ -64,7 +64,7 @@ if '--no-pictures' not in sys.argv:
         cut = []
         for im in ims:
             d = ImageChops.difference(im, Image.new('RGB', im.size, im.getpixel((3, 3)))).convert('L').point(lambda p: 255 if p > 14 else 0); cut.append(im.crop(d.getbbox()))
-        real = [M[i]['size_mm'][1] for i in v['picture'][1:].split(',')]; top = max(real); hs = [470 * (r / top) ** .8 for r in real]
+        real = [M[i]['size_mm'][1] for i in v['picture'][1:].split(',')]; top = max(real); hs = [470 * max(.35, (r / top) ** .8) for r in real]
         ws = [c.width * h / c.height for c, h in zip(cut, hs)]; f = min(1, (W - 60 - 24 * (len(ws) - 1)) / sum(ws)); gap = (W - sum(ws) * f) / (len(ws) + 1); x = gap
         for c, w, h in zip(cut, ws, hs): c = c.resize((round(w * f), round(h * f)), Image.LANCZOS); o.paste(c, (round(x), round(H / 2 + 235 * f - c.height))); x += w * f + gap
         o.save(img / f'rooms/line-{k}.webp', quality=84)
