@@ -43,7 +43,7 @@
       if (me !== run) return;
       var t = terms(q); hits = [];
       d.items.forEach(function (p) {
-        var c = d.cats[p[3]]; if ((line && c[2] !== line) || (dept && c[1] !== dept)) return;
+        var c = d.cats[p[3]]; if ((line && (c[2] === 'today' && p[5] ? 'period' : c[2]) !== line) || (dept && c[1] !== dept)) return;
         var name = norm(p[1]), rest = norm([p[0], p[2], p[6], c[0]].join(' ')), score = 0;
         for (var i = 0; i < t.length; i++) {
           var at = name.indexOf(t[i]);

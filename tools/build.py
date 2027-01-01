@@ -1,10 +1,10 @@
 """Builds the whole site and the PDF files from data/. python3 tools/build.py [--no-pdf]"""
-import functools, html, http.server, json, re, sys, threading
+import itertools, functools, html, http.server, json, re, sys, threading
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]
 D = json.load(open(R / 'data/library.json')); SEL = json.load(open(R / 'data/selection.json'))
 P, T = D['products'], D['totals']; ST = json.load(open(R / 'data/structure.json')); PAGES = []
-LINES, DEPTS, ROOMS = ST['lines'], ST['departments'], D['rooms']; CAT = {c['id']: c for c in D['categories']}
+LINES, DEPTS, ROOMS = ST['lines'], ST['departments'], D['rooms']; CAT = {c['id']: {**c, 'description': ST['category_text'].get(c['id'], c['description'])} for c in D['categories']}
 DEPT = {c: d for d, v in DEPTS.items() for c in v['categories']}; BY = {c: [p for p in P.values() if p['category'] == c] for c in CAT}
 RANGE = {i: k for k, v in SEL.items() for i in v['ids']}; FEATURED = set(RANGE); F = {i: P[i] for i in RANGE}
 SIGNS = {'escape': 'Escape routes', 'emergency': 'Emergency equipment', 'lifesaving': 'Life-saving', 'launching': 'Launching instructions', 'fire': 'Fire equipment', 'plan': 'Fire plan symbols', 'prohibition': 'Prohibition', 'warning': 'Warning', 'mandatory': 'Mandatory', 'security': 'Security', 'rooms-bridge': 'Rooms: bridge and engine', 'rooms-accommodation': 'Rooms: accommodation', 'rooms-deck': 'Rooms: deck', 'pipes': 'Pipes', 'dangerous-goods': 'Dangerous goods', 'chemicals': 'Chemicals', 'garbage': 'Garbage', 'hull': 'Hull'}
@@ -30,7 +30,9 @@ def linked(t, root):
     """{{id}} becomes a link to the product; without a root, only its name (PDF files)."""
     return re.sub(r'\{\{([^}]+)\}\}', lambda m: f'<a href="{root}products/{m[1]}.html">{e(P[m[1]]["name"])}</a>' if root is not None else e(P[m[1]]['name']), e(t))
 def bare(t): return html.unescape(linked(t, None))
-def line_of(p): return ST['category_lines'].get(p['category'], 'today')
+def line_of(p):
+    """The line follows from the category. An older unit in a category of today belongs to the collection."""
+    k = ST['category_lines'].get(p['category'], 'today'); return 'period' if k == 'today' and p['era'] else k
 def years(p): return f'{p["era"][0]} to {p["era"][1]}' if p['era'] else ''
 def card(p, root): return f'<a class="item" href="{root}products/{p["id"]}.html"><img src="{root}assets/img/models/{p["id"]}.webp" alt="" loading="lazy" width="780" height="530"><b>{e(p["name"])}</b><span>{p["code"]}, {years(p) or size(p)}</span></a>'
 def tile(href, img, title, text, count='', cls=''): return f'<a class="tile {cls}" href="{href}"><img src="{img}" alt="" loading="lazy" width="1280" height="720"><span class="t"><b>{e(title)}</b><i>{e(count)}</i></span><span>{e(text)}</span></a>'
@@ -66,7 +68,8 @@ def room_tile(i, root): r = ROOMS[i]; return tile(f'{root}rooms/{i}.html', root 
 def dept_count(d): return sum(len(BY[c]) for c in DEPTS[d]['categories'])
 def dept_tiles(root): return '<div class="tiles dense">' + ''.join(tile(f'{root}products/{d}/index.html', f'{root}assets/img/rooms/{v["picture"]}.webp', v['title'], v['lead'], f'{dept_count(d)} products') for d, v in DEPTS.items()) + '</div>'
 def line_img(k): v = LINES[k]['picture']; return f'assets/img/rooms/line-{k}.webp' if v[0] == '@' else f'assets/img/rooms/{v}.webp'
-def line_count(k): return sum(len(BY[c]) for c in BY if cat_line(c) == k)
+def line_count(k): return sum(line_of(p) == k for p in P.values())
+def wide(k): return line_count(k) > 150   # too many for one page: show the categories instead of the products
 def line_tiles(root): return '<div class="tiles">' + ''.join(tile(f'{root}lines/{k}.html', root + line_img(k), v['title'], v['lead'], f'{line_count(k):,} products') + '' for k, v in LINES.items()) + '</div>'
 
 def check():
@@ -144,10 +147,12 @@ def site():
         for d, dv in DEPTS.items():
             cs = [c for c in dv['categories'] if cat_line(c) == k]
             if not cs: continue
-            if k == 'today': groups += f'<div><h3><a href="../products/{d}/index.html">{e(dv["title"])}</a></h3><ul>' + ''.join(f'<li><a href="../{cat_url(c)}">{e(cat_title(c))}</a> <span>{len(BY[c])}</span></li>' for c in cs) + '</ul></div>'
+            if wide(k): groups += f'<div><h3><a href="../products/{d}/index.html">{e(dv["title"])}</a></h3><ul>' + ''.join(f'<li><a href="../{cat_url(c)}">{e(cat_title(c))}</a> <span>{len(BY[c])}</span></li>' for c in cs) + '</ul></div>'
             else: groups += ''.join(f'<h2 class="line"><a href="../{cat_url(c)}">{e(cat_title(c))}</a> <span>{len(BY[c])} products</span></h2><div class="grid">{"".join(card(p, "../") for p in BY[c])}</div>' for c in cs)
-        groups = f'<h2>Products in this line</h2><div class="index">{groups}</div>' if k == 'today' else groups
-        rs = [i for g in ST['rooms'].values() for i in g['ids'] if g is not ST['rooms']['halls'] and k != 'today' and any(line_of(P[m]) == k for m in ROOMS[i]['models'])] if k != 'today' else ST['rooms']['ship-bridges']['ids'][:3]
+        groups = f'<h2>Products in this line</h2><div class="index">{groups}</div>' if wide(k) else groups
+        mine = {i: sum(line_of(P[m]) == k for m in r['models']) / len(r['models']) for i, r in ROOMS.items()}   # rooms made mostly from this line, one from each kind first
+        kinds = [[i for i in sorted(g['ids'], key=lambda i: -mine[i]) if mine[i] >= (.3 if k != 'today' else .9) and 'rooms/' in room_img(i)] for n, g in ST['rooms'].items() if n != 'halls']
+        rs = [x for row in itertools.zip_longest(*kinds) for x in row if x][:9]
         inplace = f'<section class="tint"><div class="wrap"><h2>Put together</h2><div class="tiles">{"".join(room_tile(i, "../") for i in rs)}</div></div></section>' if rs else ''
         page(f'lines/{k}.html', f'{v["title"]} | KVITVARDE Maritime', f'<section class="tight"><div class="wrap"><div class="pd"><img class="plain" src="../{line_img(k)}" alt="{e(v["title"])} equipment" width="1280" height="720"><div><h1 class="name">{e(v["title"])}</h1><p><strong>{e(v["years"])}</strong></p><p>{e(v["lead"])}</p>{table(v["traits"])}<p class="after">{e(v["fits"])}</p></div></div></div></section>{inplace}<section><div class="wrap">{groups}</div></section>', v['lead'], [('lines/index.html', 'Design lines')])
 
